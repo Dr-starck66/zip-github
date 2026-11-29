@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Source metadata only; no copied full article texts and no automatic indexability",
-  "checkedUTC": "2026-11-28T10:44:19.162307+00:00",
+  "checkedUTC": "2026-11-29T10:49:55.568035+00:00",
   "totalJune2018": 259,
   "records": [
     {
@@ -18,8 +18,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 43,
-      "lastAttemptUTC": "2026-11-28T10:44:00.315105+00:00"
+      "attemptCount": 44,
+      "lastAttemptUTC": "2026-11-29T10:48:46.426458+00:00"
     },
     {
       "path": "/2018/06/aduanas-dispondra-de-inteligencia.html",
@@ -193,8 +193,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 43,
-      "lastAttemptUTC": "2026-11-28T10:44:06.659884+00:00"
+      "attemptCount": 44,
+      "lastAttemptUTC": "2026-11-29T10:49:03.328597+00:00"
     },
     {
       "path": "/2018/06/apresan-dos-ancianos-de-78-y-85-anos.html",
@@ -1162,8 +1162,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 43,
-      "lastAttemptUTC": "2026-11-28T10:44:13.865045+00:00"
+      "attemptCount": 44,
+      "lastAttemptUTC": "2026-11-29T10:49:20.052442+00:00"
     },
     {
       "path": "/2018/06/el-cantautor-manuel-jimenez-viajara-ny.html",
@@ -1725,20 +1725,13 @@
     },
     {
       "path": "/2018/06/felix-bautista-se-burla-de-estados.html",
-      "status": "capture-incomplete",
+      "status": "fetch-failed",
+      "error": "URLError",
       "archiveUrl": "https://web.archive.org/web/20180617211752id_/http://www.eldiariodelcibao.com:80/2018/06/felix-bautista-se-burla-de-estados.html",
-      "archiveTimestamp": "20180617211752",
-      "originalTitle": "Félix Bautista se burla de Estados Unidos; no tengo cuentas ni bienes alla...",
-      "originalDate": "2018-06-13",
-      "sourceBodyWords": 29,
-      "sourceBodySha256": "1fd7e0a4a77d60f71dc547c432e045ffdca827a9bad1a98a5bc401eb63e70e6b",
-      "sourceExcerpt": "",
-      "httpStatus": 200,
       "indexable": false,
-      "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 43,
-      "lastAttemptUTC": "2026-11-28T10:44:19.161964+00:00"
+      "attemptCount": 44,
+      "lastAttemptUTC": "2026-11-29T10:49:50.742619+00:00"
     },
     {
       "path": "/2018/06/felix-bautista-tiene-rd84-mil-600.html",
@@ -2462,8 +2455,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 43,
-      "lastAttemptUTC": "2026-11-28T10:43:55.449078+00:00"
+      "attemptCount": 44,
+      "lastAttemptUTC": "2026-11-29T10:48:30.322901+00:00"
     },
     {
       "path": "/2018/06/marcha-verde-convoca-para-el-12-de.html",
@@ -3221,8 +3214,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 43,
-      "lastAttemptUTC": "2026-11-28T10:43:54.776978+00:00"
+      "attemptCount": 44,
+      "lastAttemptUTC": "2026-11-29T10:48:35.451253+00:00"
     },
     {
       "path": "/2018/06/por-carolina-pichardolistin-diario.html",
@@ -3516,8 +3509,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 43,
-      "lastAttemptUTC": "2026-11-28T10:44:06.010617+00:00"
+      "attemptCount": 44,
+      "lastAttemptUTC": "2026-11-29T10:49:04.395110+00:00"
     },
     {
       "path": "/2018/06/roberto-rosario-sale-en-defensa-de.html",
@@ -3565,8 +3558,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 43,
-      "lastAttemptUTC": "2026-11-28T10:43:58.425957+00:00"
+      "attemptCount": 44,
+      "lastAttemptUTC": "2026-11-29T10:48:38.478515+00:00"
     },
     {
       "path": "/2018/06/sacerdote-critica-posicion-masalles.html",
@@ -3724,20 +3717,13 @@
     },
     {
       "path": "/2018/06/sepultan-restos-del-adolescente-de-15.html",
-      "status": "capture-incomplete",
+      "status": "fetch-failed",
+      "error": "URLError",
       "archiveUrl": "https://web.archive.org/web/20180702014224id_/http://www.eldiariodelcibao.com:80/2018/06/sepultan-restos-del-adolescente-de-15.html",
-      "archiveTimestamp": "20180702014224",
-      "originalTitle": "Sepultan restos del adolescente de 15 años, Lesandro Guzmán Feliz (Junior) en El Bronx",
-      "originalDate": "2018-06-27",
-      "sourceBodyWords": 20,
-      "sourceBodySha256": "ccb0946c255870461fcdb2aa15e19f5f89ede00adc1e879598f0aa243446d23c",
-      "sourceExcerpt": "",
-      "httpStatus": 200,
       "indexable": false,
-      "provenance": "capture-requires-human-review",
       "alternatesExamined": 3,
-      "attemptCount": 43,
-      "lastAttemptUTC": "2026-11-28T10:44:15.362832+00:00"
+      "attemptCount": 44,
+      "lastAttemptUTC": "2026-11-29T10:49:55.567529+00:00"
     },
     {
       "path": "/2018/06/servio-tulio-advierte-juez-designado.html",
