@@ -1,0 +1,231 @@
+{
+  "photos": [
+    {
+      "key": "jigsaw",
+      "file": "Jigsaw puzzle in progress.jpg",
+      "artist": "Balise42",
+      "lic": "by-sa/4.0",
+      "alt": "A jigsaw puzzle being assembled on a table",
+      "w": 1440,
+      "h": 1080,
+      "src": "/assets/puzzles-20261129/jigsaw.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jigsaw_puzzle_in_progress.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Jigsaw_puzzle_in_progress.jpg/1920px-Jigsaw_puzzle_in_progress.jpg"
+    },
+    {
+      "key": "qiskit",
+      "file": "QiskitBlocks Minetest 5.6.1 screenshot 20230205 125927.png",
+      "artist": "James Weaver / JavaFXpert (QiskitBlocks); see source for additional credits",
+      "lic": "by-sa/3.0",
+      "alt": "QiskitBlocks educational puzzle world in Minetest",
+      "w": 1440,
+      "h": 810,
+      "src": "/assets/puzzles-20261129/qiskit.png",
+      "source": "https://commons.wikimedia.org/wiki/File:QiskitBlocks_Minetest_5.6.1_screenshot_20230205_125927.png",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/QiskitBlocks_Minetest_5.6.1_screenshot_20230205_125927.png/1920px-QiskitBlocks_Minetest_5.6.1_screenshot_20230205_125927.png"
+    },
+    {
+      "key": "cubes",
+      "file": "Rubik's Cube Collection (4214513596).jpg",
+      "artist": "Gerwin Sturm",
+      "lic": "by-sa/2.0",
+      "alt": "A collection of differently shaped twisty puzzles",
+      "w": 1440,
+      "h": 1063,
+      "src": "/assets/puzzles-20261129/cubes.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rubik%27s_Cube_Collection_%284214513596%29.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Rubik%27s_Cube_Collection_%284214513596%29.jpg/1920px-Rubik%27s_Cube_Collection_%284214513596%29.jpg"
+    },
+    {
+      "key": "chess",
+      "file": "Chess game Staunton No. 6 perfil view 8.jpg",
+      "artist": "Wilfredor",
+      "lic": "zero/1.0",
+      "alt": "Chess pieces arranged on a board",
+      "w": 1440,
+      "h": 945,
+      "src": "/assets/puzzles-20261129/chess.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6_perfil_view_8.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Chess_game_Staunton_No._6_perfil_view_8.jpg/1920px-Chess_game_Staunton_No._6_perfil_view_8.jpg"
+    },
+    {
+      "key": "number-tiles",
+      "file": "2048-game-app.png",
+      "artist": "Wabsense",
+      "lic": "by/4.0",
+      "alt": "A 2048 game implementation showing numbered tiles",
+      "w": 1271,
+      "h": 643,
+      "src": "/assets/puzzles-20261129/number-tiles.png",
+      "source": "https://commons.wikimedia.org/wiki/File:2048-game-app.png",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dest": "https://upload.wikimedia.org/wikipedia/commons/3/3b/2048-game-app.png"
+    },
+    {
+      "key": "word-puzzle",
+      "file": "SpellTower screenshot - Tutorial.png",
+      "artist": "Zach Gage",
+      "lic": "by-sa/3.0",
+      "alt": "SpellTower tutorial showing a digital word puzzle",
+      "w": 1536,
+      "h": 2048,
+      "src": "/assets/puzzles-20261129/word-puzzle.png",
+      "source": "https://commons.wikimedia.org/wiki/File:SpellTower_screenshot_-_Tutorial.png",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://upload.wikimedia.org/wikipedia/commons/9/93/SpellTower_screenshot_-_Tutorial.png"
+    },
+    {
+      "key": "controls",
+      "file": "Xbox One gamepads, gaming keyboard and mouse.jpg",
+      "artist": "Jean-Marc Trappler",
+      "lic": "by-sa/4.0",
+      "alt": "Gamepads, gaming keyboard and mouse",
+      "w": 1440,
+      "h": 808,
+      "src": "/assets/puzzles-20261129/controls.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Xbox_One_gamepads%2C_gaming_keyboard_and_mouse.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Xbox_One_gamepads%2C_gaming_keyboard_and_mouse.jpg/1920px-Xbox_One_gamepads%2C_gaming_keyboard_and_mouse.jpg"
+    },
+    {
+      "key": "handheld",
+      "file": "System 7 on the Steamdeck running in a web browser, fullscreen.jpg",
+      "artist": "Thomas Vogt",
+      "lic": "by/2.0",
+      "alt": "Steam Deck displaying a browser-based system emulator (not a puzzle game)",
+      "w": 1440,
+      "h": 962,
+      "src": "/assets/puzzles-20261129/handheld.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:System_7_on_the_Steamdeck_running_in_a_web_browser%2C_fullscreen.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/System_7_on_the_Steamdeck_running_in_a_web_browser%2C_fullscreen.jpg/1920px-System_7_on_the_Steamdeck_running_in_a_web_browser%2C_fullscreen.jpg"
+    },
+    {
+      "key": "console",
+      "file": "Nintendo-Famicom-Console-Set-FL.jpg",
+      "artist": "Evan-Amos",
+      "lic": "pd",
+      "alt": "Nintendo Famicom console and controllers",
+      "w": 1440,
+      "h": 769,
+      "src": "/assets/puzzles-20261129/console.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Famicom-Console-Set-FL.jpg",
+      "license": "",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Nintendo-Famicom-Console-Set-FL.jpg/1920px-Nintendo-Famicom-Console-Set-FL.jpg"
+    },
+    {
+      "key": "escape",
+      "file": "Escape Room - \"The Expedition\" (Escape Quest Bethesda).jpg",
+      "artist": "Hudson Bloom",
+      "lic": "by-sa/4.0",
+      "alt": "A participant solving an escape-room puzzle in Bethesda, Maryland",
+      "w": 1440,
+      "h": 1080,
+      "src": "/assets/puzzles-20261129/escape.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Escape_Room_-_%22The_Expedition%22_%28Escape_Quest_Bethesda%29.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Escape_Room_-_%22The_Expedition%22_%28Escape_Quest_Bethesda%29.jpg/1920px-Escape_Room_-_%22The_Expedition%22_%28Escape_Quest_Bethesda%29.jpg"
+    },
+    {
+      "key": "mechanical",
+      "file": "Mech puzzle 3 disassembled.jpg",
+      "artist": "Handige Harry",
+      "lic": "by-sa/2.5",
+      "alt": "Disassembled pieces of a mechanical puzzle",
+      "w": 1440,
+      "h": 1251,
+      "src": "/assets/puzzles-20261129/mechanical.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mech_puzzle_3_disassembled.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Mech_puzzle_3_disassembled.jpg/1920px-Mech_puzzle_3_disassembled.jpg"
+    },
+    {
+      "key": "props",
+      "file": "86th FSS unveils Port Royal Mystery Escape Room 160621-F-ZC075-092.jpg",
+      "artist": "U.S. Air Force / Airman 1st Class Tryphena Mayhugh",
+      "lic": "pd",
+      "alt": "Coins and jewels used as props in a Port Royal-themed escape room",
+      "w": 1440,
+      "h": 879,
+      "src": "/assets/puzzles-20261129/props.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:86th_FSS_unveils_Port_Royal_Mystery_Escape_Room_160621-F-ZC075-092.jpg",
+      "license": "",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/86th_FSS_unveils_Port_Royal_Mystery_Escape_Room_160621-F-ZC075-092.jpg/1920px-86th_FSS_unveils_Port_Royal_Mystery_Escape_Room_160621-F-ZC075-092.jpg"
+    },
+    {
+      "key": "color",
+      "file": "Red jigsaw puzzle piece on green pieces.jpg",
+      "artist": "Profpcde",
+      "lic": "zero/1.0",
+      "alt": "A red corner piece against a pile of green jigsaw pieces",
+      "w": 1440,
+      "h": 1080,
+      "src": "/assets/puzzles-20261129/color.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_jigsaw_puzzle_piece_on_green_pieces.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Red_jigsaw_puzzle_piece_on_green_pieces.jpg/1920px-Red_jigsaw_puzzle_piece_on_green_pieces.jpg"
+    },
+    {
+      "key": "crossword",
+      "file": "Crossword solving using ballpoint pen.jpg",
+      "artist": "guaca",
+      "lic": "by-sa/3.0",
+      "alt": "A paper crossword being completed with a ballpoint pen",
+      "w": 2448,
+      "h": 3264,
+      "src": "/assets/puzzles-20261129/crossword.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Crossword_solving_using_ballpoint_pen.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Crossword_solving_using_ballpoint_pen.jpg"
+    },
+    {
+      "key": "level",
+      "file": "QiskitBlocks Minetest 5.6.1 screenshot 20230205 132614.png",
+      "artist": "James Weaver / JavaFXpert (QiskitBlocks); see source for additional credits",
+      "lic": "by-sa/3.0",
+      "alt": "A separate puzzle area in the QiskitBlocks educational game",
+      "w": 1440,
+      "h": 810,
+      "src": "/assets/puzzles-20261129/level.png",
+      "source": "https://commons.wikimedia.org/wiki/File:QiskitBlocks_Minetest_5.6.1_screenshot_20230205_132614.png",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "dest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/QiskitBlocks_Minetest_5.6.1_screenshot_20230205_132614.png/1920px-QiskitBlocks_Minetest_5.6.1_screenshot_20230205_132614.png"
+    }
+  ],
+  "counts": [
+    {
+      "slug": "puzzles-and-puzzle-games-guide",
+      "words": 738
+    },
+    {
+      "slug": "logic-number-word-puzzle-games",
+      "words": 720
+    },
+    {
+      "slug": "free-online-puzzles-pc-mobile-offline",
+      "words": 711
+    },
+    {
+      "slug": "co-op-puzzles-escape-room-games",
+      "words": 701
+    },
+    {
+      "slug": "puzzle-game-design-accessibility",
+      "words": 771
+    }
+  ],
+  "keyword": {
+    "term": "puzzles",
+    "market": "US",
+    "volume": 368000,
+    "kd": 52,
+    "provider": "Seonio",
+    "source": "https://seonio.com/keyword/puzzles",
+    "date": "2026-11-29",
+    "scope": "broad keyword, includes non-video-game intent"
+  }
+}
