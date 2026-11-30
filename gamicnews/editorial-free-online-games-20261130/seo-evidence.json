@@ -1,0 +1,60 @@
+{
+  "keyword": "free online games",
+  "market": "United States",
+  "language": "en",
+  "source": "https://www.kwstrends.com/keywords/us/free",
+  "sourceReportUpdated": "2026-11-15",
+  "monthlySearches": 410000,
+  "keywordDifficulty": 15,
+  "independentCounterEvidence": {
+    "source": "https://mxverify.uk/keywords/low-demand-hard-to-rank",
+    "market": "worldwide",
+    "keywordDifficulty": 53,
+    "volume": 1000000,
+    "comparable": false
+  },
+  "qualification": "One US estimate meets thresholds; independent same-market confirmation unavailable",
+  "articleCounts": [
+    {
+      "slug": "free-online-games-guide",
+      "words": 1614
+    },
+    {
+      "slug": "free-browser-games-no-download",
+      "words": 1618
+    },
+    {
+      "slug": "free-online-multiplayer-games-friends",
+      "words": 1548
+    },
+    {
+      "slug": "free-online-games-low-end-pc",
+      "words": 1515
+    },
+    {
+      "slug": "free-online-games-mobile",
+      "words": 1514
+    },
+    {
+      "slug": "free-online-games-no-account",
+      "words": 1526
+    },
+    {
+      "slug": "free-online-racing-arcade-games",
+      "words": 1566
+    },
+    {
+      "slug": "free-to-play-games-costs",
+      "words": 1555
+    },
+    {
+      "slug": "safe-free-online-games",
+      "words": 1599
+    },
+    {
+      "slug": "free-online-games-accessibility",
+      "words": 1616
+    }
+  ],
+  "photoReuse": true
+}
