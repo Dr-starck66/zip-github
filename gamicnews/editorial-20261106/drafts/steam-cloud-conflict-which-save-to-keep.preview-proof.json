@@ -1,0 +1,47 @@
+{
+  "scope": "PREVIEW_ONLY",
+  "site": "gamicnews.com",
+  "canonical": "https://gamicnews.com/news/steam-cloud-conflict-which-save-to-keep",
+  "sourceSha": "13b931635c6119310541cd0102f90c3f04318eb3",
+  "previewDeployment": "dpl_HaE1nzh51JuV8NdpZPUvUKgVy5qM",
+  "previewUrl": "https://freehotels-info-test-oi1c9xr9e-ced-starcks-projects.vercel.app/news/steam-cloud-conflict-which-save-to-keep/",
+  "http": 200,
+  "bodyWords": 1795,
+  "sourceExact": true,
+  "baselineArticleHttp": 404,
+  "images": [
+    {
+      "http": 200,
+      "mime": "image/webp",
+      "bytes": 59800
+    },
+    {
+      "http": 200,
+      "mime": "image/webp",
+      "bytes": 25276
+    },
+    {
+      "http": 200,
+      "mime": "image/webp",
+      "bytes": 40320
+    }
+  ],
+  "sitemap": {
+    "old": 97,
+    "new": 98,
+    "oldUrlsPreserved": true
+  },
+  "homeLinksPreserved": true,
+  "previewNoindex": true,
+  "productionCertified": false,
+  "visualQaCurrent": false,
+  "rightsRevalidated": false,
+  "neonRehearsalWrite": "REJECTED_BY_EXISTING_CHECK_CONSTRAINT",
+  "remaining": [
+    "visual QA 390 and 1280",
+    "current image rights verification",
+    "full historic route preflight",
+    "production promotion",
+    "public ECC and receipt"
+  ]
+}
