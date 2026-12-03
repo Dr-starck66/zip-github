@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Source metadata only; no copied full article texts and no automatic indexability",
-  "checkedUTC": "2026-12-01T19:45:22.661043+00:00",
+  "checkedUTC": "2026-12-03T00:52:35.603871+00:00",
   "totalJune2018": 259,
   "records": [
     {
@@ -18,8 +18,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 46,
-      "lastAttemptUTC": "2026-12-01T19:43:48.081568+00:00"
+      "attemptCount": 47,
+      "lastAttemptUTC": "2026-12-03T00:51:46.825330+00:00"
     },
     {
       "path": "/2018/06/aduanas-dispondra-de-inteligencia.html",
@@ -193,8 +193,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 46,
-      "lastAttemptUTC": "2026-12-01T19:43:59.369750+00:00"
+      "attemptCount": 47,
+      "lastAttemptUTC": "2026-12-03T00:51:55.352029+00:00"
     },
     {
       "path": "/2018/06/apresan-dos-ancianos-de-78-y-85-anos.html",
@@ -1155,8 +1155,8 @@
       "archiveUrl": "https://web.archive.org/web/20190227045356id_/http://www.eldiariodelcibao.com:80/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
       "indexable": false,
       "alternatesExamined": 0,
-      "attemptCount": 46,
-      "lastAttemptUTC": "2026-12-01T19:44:25.489144+00:00"
+      "attemptCount": 47,
+      "lastAttemptUTC": "2026-12-03T00:52:09.318513+00:00"
     },
     {
       "path": "/2018/06/el-cantautor-manuel-jimenez-viajara-ny.html",
@@ -1723,8 +1723,8 @@
       "archiveUrl": "https://web.archive.org/web/20180617211752id_/http://www.eldiariodelcibao.com:80/2018/06/felix-bautista-se-burla-de-estados.html",
       "indexable": false,
       "alternatesExamined": 0,
-      "attemptCount": 46,
-      "lastAttemptUTC": "2026-12-01T19:44:32.654914+00:00"
+      "attemptCount": 47,
+      "lastAttemptUTC": "2026-12-03T00:52:22.324579+00:00"
     },
     {
       "path": "/2018/06/felix-bautista-tiene-rd84-mil-600.html",
@@ -2448,8 +2448,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 46,
-      "lastAttemptUTC": "2026-12-01T19:43:44.863681+00:00"
+      "attemptCount": 47,
+      "lastAttemptUTC": "2026-12-03T00:51:43.365265+00:00"
     },
     {
       "path": "/2018/06/marcha-verde-convoca-para-el-12-de.html",
@@ -3207,8 +3207,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 46,
-      "lastAttemptUTC": "2026-12-01T19:43:42.539348+00:00"
+      "attemptCount": 47,
+      "lastAttemptUTC": "2026-12-03T00:51:43.107196+00:00"
     },
     {
       "path": "/2018/06/por-carolina-pichardolistin-diario.html",
@@ -3502,8 +3502,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 46,
-      "lastAttemptUTC": "2026-12-01T19:44:06.643762+00:00"
+      "attemptCount": 47,
+      "lastAttemptUTC": "2026-12-03T00:51:56.419220+00:00"
     },
     {
       "path": "/2018/06/roberto-rosario-sale-en-defensa-de.html",
@@ -3551,8 +3551,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 46,
-      "lastAttemptUTC": "2026-12-01T19:43:45.162594+00:00"
+      "attemptCount": 47,
+      "lastAttemptUTC": "2026-12-03T00:51:46.034626+00:00"
     },
     {
       "path": "/2018/06/sacerdote-critica-posicion-masalles.html",
@@ -3714,9 +3714,9 @@
       "error": "URLError",
       "archiveUrl": "https://web.archive.org/web/20180702014224id_/http://www.eldiariodelcibao.com:80/2018/06/sepultan-restos-del-adolescente-de-15.html",
       "indexable": false,
-      "alternatesExamined": 3,
-      "attemptCount": 46,
-      "lastAttemptUTC": "2026-12-01T19:45:22.660404+00:00"
+      "alternatesExamined": 0,
+      "attemptCount": 47,
+      "lastAttemptUTC": "2026-12-03T00:52:35.603493+00:00"
     },
     {
       "path": "/2018/06/servio-tulio-advierte-juez-designado.html",
