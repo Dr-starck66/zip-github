@@ -1,0 +1,54 @@
+{
+  "brand": "LOFT54 Magazin",
+  "host": "loft54.club",
+  "lang": "de",
+  "path": "/magazin/rheinstetten-karlsruhe-nachts-heimweg-planen",
+  "theme": "#402849",
+  "description": "So planst du die späte Rückfahrt zwischen Rheinstetten und Karlsruhe, mit KVV-Verbindung, Umstieg und einer brauchbaren Alternative.",
+  "related": [
+    [
+      "LOFT54 Magazin",
+      "/magazin"
+    ],
+    [
+      "Winter-Date bei schlechtem Wetter",
+      "/magazin/winter-date-schlechtes-wetter-plan-b"
+    ]
+  ],
+  "sources": [
+    [
+      "Stadt Rheinstetten, Mobilität in Rheinstetten",
+      "https://www.rheinstetten.de/kultur--tourismus/informieren--planen/mobilitaet-in-rheinstetten"
+    ],
+    [
+      "Karlsruher Verkehrsverbund, Fahrplanauskunft",
+      "https://www.kvv.de/fahrplan/fahrplanauskunft.html"
+    ],
+    [
+      "Stadt Rheinstetten, Informationen zur Buslinie 106",
+      "https://rheinstetten.de/kvv-fahrplan-buslinie-106"
+    ]
+  ],
+  "url": "https://loft54.club/magazin/rheinstetten-karlsruhe-nachts-heimweg-planen",
+  "assetPath": "/assets/editorial-20261204/rheinstetten-karlsruhe-nachts-heimweg-planen/",
+  "asset": "https://loft54.club/assets/editorial-20261204/rheinstetten-karlsruhe-nachts-heimweg-planen/",
+  "routeFiles": {
+    "/magazin/rheinstetten-karlsruhe-nachts-heimweg-planen": "index.html",
+    "/": "home.html",
+    "/sitemap.xml": "sitemap.xml"
+  },
+  "checks": {
+    "wordCount": 1511,
+    "sourceSha256": "b93df4a438fa64e9cb47ac121a392541c86f826ced0a3c9770125f7df6d3f22c",
+    "sourceLinks": 3,
+    "images": 3,
+    "distinctAssets": true,
+    "homeLinksBefore": 39,
+    "sitemapUrlsBefore": 54
+  },
+  "verificationSitemap": "/sitemap.xml",
+  "title": "Nachts nach Hause zwischen Rheinstetten und Karlsruhe",
+  "mode": "MANUAL",
+  "editorialProfile": "14:00 Europe/Paris",
+  "date": "2026-12-04"
+}
