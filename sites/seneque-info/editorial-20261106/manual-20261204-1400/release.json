@@ -1,0 +1,58 @@
+{
+  "brand": "Sénèque & les Plaisirs",
+  "host": "seneque.info",
+  "lang": "fr",
+  "path": "/seneque-lettre-18-saturnales/",
+  "theme": "#453c2c",
+  "description": "Dans la lettre 18 à Lucilius, Sénèque réfléchit aux Saturnales, à la mesure dans la fête et à l’expérience volontaire de la frugalité.",
+  "related": [
+    [
+      "Les Saturnales et leur calendrier",
+      "/saturnales-noel-origine/"
+    ],
+    [
+      "Les mœurs dans la Rome antique",
+      "/libertinage-rome-antique/"
+    ],
+    [
+      "La lettre 47 sur la dignité à Rome",
+      "/seneque-lettre-47-esclavage-dignite-rome/"
+    ]
+  ],
+  "sources": [
+    [
+      "Sénèque, Lettres à Lucilius, lettre XVIII, traduction de Joseph Baillard",
+      "https://fr.wikisource.org/wiki/Page:Sénèque_-_Œuvres_complètes,_trad._Baillard,_tome_II.djvu/50"
+    ],
+    [
+      "Sénèque, Epistulae Morales, livre II, texte latin",
+      "https://old.www.thelatinlibrary.com/sen/seneca.ep2.shtml"
+    ],
+    [
+      "Metropolitan Museum of Art, lampe romaine en terre cuite",
+      "https://www.metmuseum.org/art/collection/search/247456"
+    ]
+  ],
+  "url": "https://seneque.info/seneque-lettre-18-saturnales/",
+  "assetPath": "/assets/editorial-20261204/seneque-lettre-18-saturnales/",
+  "asset": "https://seneque.info/assets/editorial-20261204/seneque-lettre-18-saturnales/",
+  "routeFiles": {
+    "/seneque-lettre-18-saturnales/": "index.html",
+    "/": "home.html",
+    "/sitemap.xml": "sitemap.xml"
+  },
+  "checks": {
+    "wordCount": 1536,
+    "sourceSha256": "0c6c7466b9a7f9c66aae4ed720f275bbbba7d2ad7fde5fd881156cceb2cc5ec3",
+    "sourceLinks": 3,
+    "images": 3,
+    "distinctAssets": true,
+    "homeLinksBefore": 59,
+    "sitemapUrlsBefore": 52
+  },
+  "verificationSitemap": "/sitemap.xml",
+  "title": "Sénèque aux Saturnales, ce que la lettre 18 dit de la liberté de faire la fête",
+  "mode": "MANUAL",
+  "editorialProfile": "14:00 Europe/Paris",
+  "date": "2026-12-04"
+}
