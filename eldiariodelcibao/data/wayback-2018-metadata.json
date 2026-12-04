@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Source metadata only; no copied full article texts and no automatic indexability",
-  "checkedUTC": "2026-12-03T00:52:35.603871+00:00",
+  "checkedUTC": "2026-12-04T03:27:53.578771+00:00",
   "totalJune2018": 259,
   "records": [
     {
@@ -18,8 +18,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 47,
-      "lastAttemptUTC": "2026-12-03T00:51:46.825330+00:00"
+      "attemptCount": 48,
+      "lastAttemptUTC": "2026-12-04T03:27:08.740644+00:00"
     },
     {
       "path": "/2018/06/aduanas-dispondra-de-inteligencia.html",
@@ -193,8 +193,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 47,
-      "lastAttemptUTC": "2026-12-03T00:51:55.352029+00:00"
+      "attemptCount": 48,
+      "lastAttemptUTC": "2026-12-04T03:27:18.213489+00:00"
     },
     {
       "path": "/2018/06/apresan-dos-ancianos-de-78-y-85-anos.html",
@@ -1150,13 +1150,20 @@
     },
     {
       "path": "/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
-      "status": "fetch-failed",
-      "error": "URLError",
+      "status": "capture-incomplete",
       "archiveUrl": "https://web.archive.org/web/20190227045356id_/http://www.eldiariodelcibao.com:80/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+      "archiveTimestamp": "20190227045356",
+      "originalTitle": "El cambio no viene, hay que hacerlo",
+      "originalDate": null,
+      "sourceBodyWords": 291,
+      "sourceBodySha256": "2551f84266985b2f4d71b630b02f16518b694aecc490ff65ac059bcc2b6ff2c0",
+      "sourceExcerpt": "",
+      "httpStatus": 200,
       "indexable": false,
+      "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 47,
-      "lastAttemptUTC": "2026-12-03T00:52:09.318513+00:00"
+      "attemptCount": 48,
+      "lastAttemptUTC": "2026-12-04T03:27:21.499712+00:00"
     },
     {
       "path": "/2018/06/el-cantautor-manuel-jimenez-viajara-ny.html",
@@ -1723,8 +1730,8 @@
       "archiveUrl": "https://web.archive.org/web/20180617211752id_/http://www.eldiariodelcibao.com:80/2018/06/felix-bautista-se-burla-de-estados.html",
       "indexable": false,
       "alternatesExamined": 0,
-      "attemptCount": 47,
-      "lastAttemptUTC": "2026-12-03T00:52:22.324579+00:00"
+      "attemptCount": 48,
+      "lastAttemptUTC": "2026-12-04T03:27:49.465048+00:00"
     },
     {
       "path": "/2018/06/felix-bautista-tiene-rd84-mil-600.html",
@@ -2448,8 +2455,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 47,
-      "lastAttemptUTC": "2026-12-03T00:51:43.365265+00:00"
+      "attemptCount": 48,
+      "lastAttemptUTC": "2026-12-04T03:26:55.411825+00:00"
     },
     {
       "path": "/2018/06/marcha-verde-convoca-para-el-12-de.html",
@@ -3207,8 +3214,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 47,
-      "lastAttemptUTC": "2026-12-03T00:51:43.107196+00:00"
+      "attemptCount": 48,
+      "lastAttemptUTC": "2026-12-04T03:26:57.169068+00:00"
     },
     {
       "path": "/2018/06/por-carolina-pichardolistin-diario.html",
@@ -3490,20 +3497,13 @@
     },
     {
       "path": "/2018/06/roban-en-la-habitacion-de-hotel-de.html",
-      "status": "capture-incomplete",
+      "status": "fetch-failed",
+      "error": "URLError",
       "archiveUrl": "https://web.archive.org/web/20180623142436id_/http://www.eldiariodelcibao.com:80/2018/06/roban-en-la-habitacion-de-hotel-de.html",
-      "archiveTimestamp": "20180623142436",
-      "originalTitle": "Roban en la habitación de hotel de Maluma en Moscú y se llevan un botín de casi 800.000 dólares",
-      "originalDate": "2018-06-19",
-      "sourceBodyWords": 46,
-      "sourceBodySha256": "19f8dceeef12e5bbe8cceb591be700dbad90c3fc207e6cff5a2a1c48deccb003",
-      "sourceExcerpt": "",
-      "httpStatus": 200,
       "indexable": false,
-      "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 47,
-      "lastAttemptUTC": "2026-12-03T00:51:56.419220+00:00"
+      "attemptCount": 48,
+      "lastAttemptUTC": "2026-12-04T03:27:36.841154+00:00"
     },
     {
       "path": "/2018/06/roberto-rosario-sale-en-defensa-de.html",
@@ -3551,8 +3551,8 @@
       "indexable": false,
       "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 47,
-      "lastAttemptUTC": "2026-12-03T00:51:46.034626+00:00"
+      "attemptCount": 48,
+      "lastAttemptUTC": "2026-12-04T03:26:59.463045+00:00"
     },
     {
       "path": "/2018/06/sacerdote-critica-posicion-masalles.html",
@@ -3710,13 +3710,20 @@
     },
     {
       "path": "/2018/06/sepultan-restos-del-adolescente-de-15.html",
-      "status": "fetch-failed",
-      "error": "URLError",
+      "status": "capture-incomplete",
       "archiveUrl": "https://web.archive.org/web/20180702014224id_/http://www.eldiariodelcibao.com:80/2018/06/sepultan-restos-del-adolescente-de-15.html",
+      "archiveTimestamp": "20180702014224",
+      "originalTitle": "Sepultan restos del adolescente de 15 años, Lesandro Guzmán Feliz (Junior) en El Bronx",
+      "originalDate": "2018-06-27",
+      "sourceBodyWords": 20,
+      "sourceBodySha256": "ccb0946c255870461fcdb2aa15e19f5f89ede00adc1e879598f0aa243446d23c",
+      "sourceExcerpt": "",
+      "httpStatus": 200,
       "indexable": false,
+      "provenance": "capture-requires-human-review",
       "alternatesExamined": 0,
-      "attemptCount": 47,
-      "lastAttemptUTC": "2026-12-03T00:52:35.603493+00:00"
+      "attemptCount": 48,
+      "lastAttemptUTC": "2026-12-04T03:27:53.578378+00:00"
     },
     {
       "path": "/2018/06/servio-tulio-advierte-juez-designado.html",
