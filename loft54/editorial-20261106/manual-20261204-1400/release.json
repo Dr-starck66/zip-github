@@ -39,7 +39,7 @@
   },
   "checks": {
     "wordCount": 1511,
-    "sourceSha256": "b93df4a438fa64e9cb47ac121a392541c86f826ced0a3c9770125f7df6d3f22c",
+    "sourceSha256": "f293c6a5ac5265aac415da7612bb051180891d00baddf4c030ceaf15776f4f7e",
     "sourceLinks": 3,
     "images": 3,
     "distinctAssets": true,
