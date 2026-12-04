@@ -1,0 +1,58 @@
+{
+  "brand": "GAMIC News",
+  "host": "gamicnews.com",
+  "lang": "en",
+  "path": "/news/steam-deck-microsd-storage-checklist",
+  "theme": "#203f56",
+  "description": "Choose a microSD card for Steam Deck, move a test game, preserve your saves and leave enough storage for game updates.",
+  "related": [
+    [
+      "GAMIC News",
+      "/news/"
+    ],
+    [
+      "Steam Deck offline travel checklist",
+      "/news/steam-deck-offline-travel-checklist-2026"
+    ],
+    [
+      "Steam Game Recording storage and export",
+      "/news/steam-game-recording-storage-export-clips-guide"
+    ]
+  ],
+  "sources": [
+    [
+      "Valve Steam Support, Steam Deck basic use and troubleshooting",
+      "https://help.steampowered.com/en/faqs/view/69E3-14AF-9764-4C28"
+    ],
+    [
+      "Valve, Steam Deck technical specifications",
+      "https://www.steamdeck.com/en/tech/deck"
+    ],
+    [
+      "Valve Steam Support, Steam Cloud",
+      "https://help.steampowered.com/en/faqs/view/68d2-35ab-09a9-7678"
+    ]
+  ],
+  "url": "https://gamicnews.com/news/steam-deck-microsd-storage-checklist",
+  "assetPath": "/assets/editorial-20261204/steam-deck-microsd-storage-checklist/",
+  "asset": "https://gamicnews.com/assets/editorial-20261204/steam-deck-microsd-storage-checklist/",
+  "routeFiles": {
+    "/news/steam-deck-microsd-storage-checklist": "index.html",
+    "/": "home.html",
+    "/sitemap.xml": "sitemap.xml"
+  },
+  "checks": {
+    "wordCount": 1551,
+    "sourceSha256": "9ca199c95b4efb7debce87db324149e181281b8bc411a05c41bdabe59d4e3b35",
+    "sourceLinks": 3,
+    "images": 3,
+    "distinctAssets": true,
+    "homeLinksBefore": 125,
+    "sitemapUrlsBefore": 99
+  },
+  "verificationSitemap": "/sitemap.xml",
+  "title": "Steam Deck running out of space? Build a microSD setup that survives updates",
+  "mode": "MANUAL",
+  "editorialProfile": "14:00 Europe/Paris",
+  "date": "2026-12-04"
+}
