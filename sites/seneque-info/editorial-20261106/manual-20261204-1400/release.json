@@ -22,7 +22,7 @@
   "sources": [
     [
       "Sénèque, Lettres à Lucilius, lettre XVIII, traduction de Joseph Baillard",
-      "https://fr.wikisource.org/wiki/Page:Sénèque_-_Œuvres_complètes,_trad._Baillard,_tome_II.djvu/50"
+      "https://fr.wikisource.org/wiki/Lettres_%C3%A0_Lucilius/Lettre_18"
     ],
     [
       "Sénèque, Epistulae Morales, livre II, texte latin",
@@ -42,8 +42,8 @@
     "/sitemap.xml": "sitemap.xml"
   },
   "checks": {
-    "wordCount": 1536,
-    "sourceSha256": "0c6c7466b9a7f9c66aae4ed720f275bbbba7d2ad7fde5fd881156cceb2cc5ec3",
+    "wordCount": 1539,
+    "sourceSha256": "867726e3067593e34388593bffdcfd9fa34de5303012d8cba907fa558e45c834",
     "sourceLinks": 3,
     "images": 3,
     "distinctAssets": true,

@@ -44,12 +44,12 @@ Il faut également distinguer le calendrier romain des usages modernes qu’on a
 
 ## Relire décembre à hauteur de table
 
-La lettre 18 peut se relire en repérant trois scènes. Dans la première, la ville change de rythme et invite chacun à modifier sa conduite. Dans la deuxième, Sénèque imagine comment rejoindre les autres en gardant une faculté de choix. Dans la troisième, il change lui-même de routine pour observer ce qui se passe quand son confort diminue. Prenez une minute après chaque passage pour dire à quoi la scène l’oblige à réfléchir. On peut suivre la lettre sans transformer ses observations en une suite de maximes.
+La lettre 18 peut se relire en repérant trois scènes. Dans la première, la ville change de rythme et invite chacun à modifier sa conduite. Dans la deuxième, Sénèque imagine comment rejoindre les autres en gardant une faculté de choix. Dans la troisième, il propose à Lucilius de changer de routine pour observer ce qui se passe quand le confort diminue. Prenez une minute après chaque passage pour dire à quoi la scène l’oblige à réfléchir. On peut suivre la lettre sans transformer ses observations en une suite de maximes.
 
 Revenez ensuite à Lucilius, la personne à qui le texte est adressé. Le conseil de son correspondant s’appuie sur ce qu’un proche peut essayer, mesurer et reprendre. Il ouvre un espace de jugement entre le repas choisi pour la fête, la frugalité essayée quelques jours et les circonstances que nul ne choisit. C’est une façon de regarder les Saturnales depuis une table romaine, puis de comprendre pourquoi cette scène particulière a conservé sa force dans la lecture des Lettres à Lucilius.
 
 ## Sources
 
-- [Sénèque, Lettres à Lucilius, lettre XVIII, traduction de Joseph Baillard](https://fr.wikisource.org/wiki/Page:Sénèque_-_Œuvres_complètes,_trad._Baillard,_tome_II.djvu/50)
+- [Sénèque, Lettres à Lucilius, lettre XVIII, traduction de Joseph Baillard](https://fr.wikisource.org/wiki/Lettres_%C3%A0_Lucilius/Lettre_18)
 - [Sénèque, Epistulae Morales, livre II, texte latin](https://old.www.thelatinlibrary.com/sen/seneca.ep2.shtml)
 - [Metropolitan Museum of Art, lampe romaine en terre cuite](https://www.metmuseum.org/art/collection/search/247456)
