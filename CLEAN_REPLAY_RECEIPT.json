@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-05",
+  "scope": "Internal reproduction from a new virtual environment, fresh public upstream checkouts and hash-verified captures; not an external reviewer or real hardware trial.",
+  "deepnote_run_id": "4d1f61bc-766c-4875-a7f5-d7f63164e72f",
+  "archive_sha256": "51c2e46d23b89ba12a3efdc2162df5291c7f58d3f42d8516db5f694654231d4c",
+  "python": "3.13.18 (main, Dec  4 2026, 11:42:03) [GCC 14.2.0]",
+  "node": "v24.19.0",
+  "install_returncode": 0,
+  "public_inputs_returncode": 0,
+  "simulation_returncode": 0,
+  "comparison": [
+    {
+      "gain": 1.5,
+      "clip": "02_07",
+      "method": "gmr",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.5,
+      "clip": "02_07",
+      "method": "gmr_support",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.5,
+      "clip": "02_07",
+      "method": "astra_support",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.5,
+      "clip": "02_07",
+      "method": "neutral",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.5,
+      "clip": "02_10",
+      "method": "gmr",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.5,
+      "clip": "02_10",
+      "method": "gmr_support",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.5,
+      "clip": "02_10",
+      "method": "astra_support",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.5,
+      "clip": "02_10",
+      "method": "neutral",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.25,
+      "clip": "02_07",
+      "method": "gmr",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.25,
+      "clip": "02_07",
+      "method": "gmr_support",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.25,
+      "clip": "02_07",
+      "method": "astra_support",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.25,
+      "clip": "02_07",
+      "method": "neutral",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.25,
+      "clip": "02_10",
+      "method": "gmr",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.25,
+      "clip": "02_10",
+      "method": "gmr_support",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.25,
+      "clip": "02_10",
+      "method": "astra_support",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    },
+    {
+      "gain": 1.25,
+      "clip": "02_10",
+      "method": "neutral",
+      "same_outcomes": true,
+      "max_error_delta_deg": 0
+    }
+  ],
+  "trial_count": 16,
+  "max_delta_deg": 0,
+  "external_reviewer": false,
+  "hardware_validated": false
+}
