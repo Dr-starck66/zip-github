@@ -189,12 +189,36 @@ def _alternative_snapshots(row):
     return (stamps + [s for s in _availability_snapshots(row) if s not in seen])[:3]
 
 
+def evidence_rank(item):
+    status = item.get("status")
+    return (3 if status == "evidence-metadata" else 2 if status == "capture-incomplete" else 1,
+            bool(item.get("originalDate")), bool(item.get("originalTitle")),
+            bool(item.get("sourceBodySha256")), int(item.get("sourceBodyWords") or 0))
+
+
+def preserve_evidence(prior, item, attempted_at):
+    """Keep coherent best capture; record the latest attempt independently."""
+    if prior and prior["path"] != item["path"]:
+        raise ValueError("capture path mismatch")
+    best = prior if prior and evidence_rank(prior) >= evidence_rank(item) else item
+    result = dict(best)
+    result["attemptCount"] = int(prior.get("attemptCount", 1)) + 1 if prior else 1
+    result["lastAttemptUTC"] = attempted_at
+    result["lastAttemptStatus"] = item.get("status")
+    result["lastAttemptArchiveUrl"] = item.get("archiveUrl")
+    result["lastAttemptAlternatesExamined"] = item.get("alternatesExamined", 0)
+    result["lastAttemptError"] = item.get("error")
+    result["indexable"] = False
+    return result
+
+
 def process(row):
     first = _process_capture(row)
     if first.get("status") == "evidence-metadata":
         return first
     if first.get("status") not in {"capture-incomplete", "fetch-failed"}:
         return first
+    best = first
     attempts = 0
     for timestamp in _alternative_snapshots(row):
         attempts += 1
@@ -204,8 +228,10 @@ def process(row):
             candidate["alternateCaptureVerified"] = True
             candidate["alternatesExamined"] = attempts
             return candidate
-    first["alternatesExamined"] = attempts
-    return first
+        if evidence_rank(candidate) > evidence_rank(best):
+            best = candidate
+    best["alternatesExamined"] = attempts
+    return best
 
 
 def main():
@@ -243,9 +269,8 @@ def main():
         for i, fut in enumerate(concurrent.futures.as_completed(futures),1):
             item = fut.result()
             prior = by_path.get(item["path"], {})
-            item["attemptCount"] = int(prior.get("attemptCount", 1)) + 1 if prior else 1
-            item["lastAttemptUTC"] = datetime.now(timezone.utc).isoformat()
-            by_path[item["path"]] = item
+            by_path[item["path"]] = preserve_evidence(
+                prior, item, datetime.now(timezone.utc).isoformat())
             if i%20==0 or i==len(candidates):
                 good = sum(x.get("status")=="evidence-metadata" for x in by_path.values())
                 print(json.dumps({"completed":i,"total":len(candidates),"withEvidence":good}),flush=True)
