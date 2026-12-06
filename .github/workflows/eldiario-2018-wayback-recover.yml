@@ -24,6 +24,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install --disable-pip-version-check "beautifulsoup4==4.12.3"
+      - name: Offline evidence preservation regression gate
+        run: python eldiariodelcibao/tests/test_wayback_preservation.py
       - name: Recover and validate only June 2018 metadata
         run: |
           python eldiariodelcibao/scripts/recover-wayback-2018.py --limit 259 --workers 4
