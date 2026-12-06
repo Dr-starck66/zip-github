@@ -4,6 +4,7 @@ on:
     branches: [eldiariodelcibao-restauration-2018, eldiariodelcibao-metadata-integration]
     paths:
       - "eldiariodelcibao/scripts/recover-wayback-2018.py"
+      - "eldiariodelcibao/tests/test_wayback_preservation.py"
       - ".github/workflows/eldiario-2018-wayback-recover.yml"
   workflow_dispatch:
 permissions:
