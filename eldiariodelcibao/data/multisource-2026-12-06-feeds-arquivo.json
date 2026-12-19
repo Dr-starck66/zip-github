@@ -1,0 +1,235 @@
+{
+  "utc": "2026-12-06T15:49:17.220109+00:00",
+  "feeds": [
+    {
+      "requested": "https://www.soydemao.com/feeds/posts/default",
+      "params": {
+        "alt": "json",
+        "published-min": "2018-06-01T00:00:00Z",
+        "published-max": "2018-07-01T00:00:00Z",
+        "max-results": "500"
+      },
+      "http": 200,
+      "url": "https://www.soydemao.com/feeds/posts/default?alt=json&published-min=2018-06-01T00%3A00%3A00Z&published-max=2018-07-01T00%3A00%3A00Z&max-results=500",
+      "bytes": 1839,
+      "sha256": "2edcc735c43a1c457f1aed0da4a795cc6e2ab37e9a805cae6a4d56ec7e08135c",
+      "feedId": "tag:blogger.com,1999:blog-5753669745414396956",
+      "feedTitle": " Soydemao.com",
+      "entryCount": 0,
+      "totalResults": "0",
+      "matches": []
+    },
+    {
+      "requested": "https://eldiariodelcibao.blogspot.com/feeds/posts/default",
+      "params": {
+        "alt": "json",
+        "published-min": "2018-06-01T00:00:00Z",
+        "published-max": "2018-07-01T00:00:00Z",
+        "max-results": "500"
+      },
+      "http": 200,
+      "url": "https://eldiariodelcibao.blogspot.com/feeds/posts/default?alt=json&published-min=2018-06-01T00%3A00%3A00Z&published-max=2018-07-01T00%3A00%3A00Z&max-results=500",
+      "bytes": 1570,
+      "sha256": "e158c19e1ba3e95cfc24c33aa385365c594febfc3e9ec08c026ab0589fd7e626",
+      "feedId": "tag:blogger.com,1999:blog-635601202065854036",
+      "feedTitle": "ELDIARIODELCIBAO.com",
+      "entryCount": 0,
+      "totalResults": "0",
+      "matches": []
+    },
+    {
+      "requested": "https://soydemao.blogspot.com/feeds/posts/default",
+      "params": {
+        "alt": "json",
+        "published-min": "2018-06-01T00:00:00Z",
+        "published-max": "2018-07-01T00:00:00Z",
+        "max-results": "500"
+      },
+      "http": 200,
+      "url": "https://soydemao.blogspot.com/feeds/posts/default?alt=json&published-min=2018-06-01T00%3A00%3A00Z&published-max=2018-07-01T00%3A00%3A00Z&max-results=500",
+      "bytes": 1623,
+      "sha256": "ebe931aed01032b828c735768fb8a1bfba9a95036ad5d5ec4b5451520f9d34b6",
+      "feedId": "tag:blogger.com,1999:blog-3750570723743842673",
+      "feedTitle": "Mao, Ciudad de los Bellos Atardeceres",
+      "entryCount": 0,
+      "totalResults": "0",
+      "matches": []
+    }
+  ],
+  "arquivo": [
+    {
+      "requested": "https://arquivo.pt/textsearch",
+      "params": {
+        "versionHistory": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+        "from": "20180601000000",
+        "to": "20201231235959",
+        "maxItems": "20"
+      },
+      "http": 200,
+      "url": "https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.eldiariodelcibao.com%2F2018%2F06%2F20-anos-de-prision-productor-de-tv.html&from=20180601000000&to=20201231235959&maxItems=20",
+      "bytes": 350,
+      "sha256": "c4e423288054a05db796fdcb013a854675b4bbc64fcb42048d9a3ac47d7a4d8e",
+      "path": "/2018/06/20-anos-de-prision-productor-de-tv.html",
+      "estimatedResults": 0,
+      "items": []
+    },
+    {
+      "requested": "https://arquivo.pt/textsearch",
+      "params": {
+        "versionHistory": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+        "from": "20180601000000",
+        "to": "20201231235959",
+        "maxItems": "20"
+      },
+      "http": 200,
+      "url": "https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.eldiariodelcibao.com%2F2018%2F06%2Fangel-delgado-de-haina-para-la-nba.html&from=20180601000000&to=20201231235959&maxItems=20",
+      "bytes": 350,
+      "sha256": "b17b6a2054b8e12e3a6a14bd1319eb57af60ef0ba3df9bc1c80cb229777c2774",
+      "path": "/2018/06/angel-delgado-de-haina-para-la-nba.html",
+      "estimatedResults": 0,
+      "items": []
+    },
+    {
+      "requested": "https://arquivo.pt/textsearch",
+      "params": {
+        "versionHistory": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+        "from": "20180601000000",
+        "to": "20201231235959",
+        "maxItems": "20"
+      },
+      "http": 200,
+      "url": "https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.eldiariodelcibao.com%2F2018%2F06%2Fel-cambio-no-viene-hay-que-hacerlo.html&from=20180601000000&to=20201231235959&maxItems=20",
+      "bytes": 350,
+      "sha256": "2cdf85b7d7d8e5e03cce76c59e6654a7f317910d725995d57e6439310eb219b7",
+      "path": "/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+      "estimatedResults": 0,
+      "items": []
+    },
+    {
+      "requested": "https://arquivo.pt/textsearch",
+      "params": {
+        "versionHistory": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+        "from": "20180601000000",
+        "to": "20201231235959",
+        "maxItems": "20"
+      },
+      "http": 200,
+      "url": "https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.eldiariodelcibao.com%2F2018%2F06%2Ffelix-bautista-se-burla-de-estados.html&from=20180601000000&to=20201231235959&maxItems=20",
+      "bytes": 350,
+      "sha256": "36161ac0c7437390e63ce3008f7599deb62dcb690e7cbef09b5b29c454d10fb7",
+      "path": "/2018/06/felix-bautista-se-burla-de-estados.html",
+      "estimatedResults": 0,
+      "items": []
+    },
+    {
+      "requested": "https://arquivo.pt/textsearch",
+      "params": {
+        "versionHistory": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+        "from": "20180601000000",
+        "to": "20201231235959",
+        "maxItems": "20"
+      },
+      "http": 200,
+      "url": "https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.eldiariodelcibao.com%2F2018%2F06%2Flos-yankees-otorgan-un-minuto-de.html&from=20180601000000&to=20201231235959&maxItems=20",
+      "bytes": 348,
+      "sha256": "7138066309c6f5f6d89a8665663ccc30cb1ec524b50abbd5d15775f831053318",
+      "path": "/2018/06/los-yankees-otorgan-un-minuto-de.html",
+      "estimatedResults": 0,
+      "items": []
+    },
+    {
+      "requested": "https://arquivo.pt/textsearch",
+      "params": {
+        "versionHistory": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+        "from": "20180601000000",
+        "to": "20201231235959",
+        "maxItems": "20"
+      },
+      "http": 200,
+      "url": "https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.eldiariodelcibao.com%2F2018%2F06%2Fpolito-vega-rey-abandonado.html&from=20180601000000&to=20201231235959&maxItems=20",
+      "bytes": 342,
+      "sha256": "10d9d7973b64a93dec74da479df5b108df338ba7cf3234aaf42e93f7bf4dd7e3",
+      "path": "/2018/06/polito-vega-rey-abandonado.html",
+      "estimatedResults": 0,
+      "items": []
+    },
+    {
+      "requested": "https://arquivo.pt/textsearch",
+      "params": {
+        "versionHistory": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+        "from": "20180601000000",
+        "to": "20201231235959",
+        "maxItems": "20"
+      },
+      "http": 200,
+      "url": "https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.eldiariodelcibao.com%2F2018%2F06%2Froban-en-la-habitacion-de-hotel-de.html&from=20180601000000&to=20201231235959&maxItems=20",
+      "bytes": 350,
+      "sha256": "82e9fcfc1adfb1cbae93e71965fd6f6c4919ab65edce36c6d1fb9fc894261e2b",
+      "path": "/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+      "estimatedResults": 0,
+      "items": []
+    },
+    {
+      "requested": "https://arquivo.pt/textsearch",
+      "params": {
+        "versionHistory": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+        "from": "20180601000000",
+        "to": "20201231235959",
+        "maxItems": "20"
+      },
+      "http": 200,
+      "url": "https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.eldiariodelcibao.com%2F2018%2F06%2Fsacan-por-la-fuerza-haitianos-ilegales.html&from=20180601000000&to=20201231235959&maxItems=20",
+      "bytes": 354,
+      "sha256": "e9b246ed68da08efa35e780bc61f6ebcba835eea3be70e842499a6aa4c569e56",
+      "path": "/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+      "estimatedResults": 0,
+      "items": []
+    },
+    {
+      "requested": "https://arquivo.pt/textsearch",
+      "params": {
+        "versionHistory": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+        "from": "20180601000000",
+        "to": "20201231235959",
+        "maxItems": "20"
+      },
+      "http": 200,
+      "url": "https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.eldiariodelcibao.com%2F2018%2F06%2Fsepultan-restos-del-adolescente-de-15.html&from=20180601000000&to=20201231235959&maxItems=20",
+      "bytes": 353,
+      "sha256": "7d74593144c1d3ff7b84399ab4bdf79c3117cdc3bf4a0f7adec7fab5a5b980c4",
+      "path": "/2018/06/sepultan-restos-del-adolescente-de-15.html",
+      "estimatedResults": 0,
+      "items": []
+    }
+  ],
+  "commonCrawlExact": [
+    {
+      "requested": "https://index.commoncrawl.org/CC-MAIN-2018-26-index",
+      "params": {
+        "url": "www.eldiariodelcibao.com/2018/06/aduanas-dispondra-de-inteligencia.html",
+        "output": "json"
+      },
+      "http": 504,
+      "url": "https://index.commoncrawl.org/CC-MAIN-2018-26-index?url=www.eldiariodelcibao.com%2F2018%2F06%2Faduanas-dispondra-de-inteligencia.html&output=json",
+      "bytes": 168,
+      "sha256": "2b7214512864827a96e72c8d54f2f9e69010617e3b3155484240bac3f0da8857",
+      "path": "/2018/06/aduanas-dispondra-de-inteligencia.html"
+    },
+    {
+      "requested": "https://index.commoncrawl.org/CC-MAIN-2018-26-index",
+      "params": {
+        "url": "www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+        "output": "json"
+      },
+      "http": 504,
+      "url": "https://index.commoncrawl.org/CC-MAIN-2018-26-index?url=www.eldiariodelcibao.com%2F2018%2F06%2Fel-cambio-no-viene-hay-que-hacerlo.html&output=json",
+      "bytes": 168,
+      "sha256": "2b7214512864827a96e72c8d54f2f9e69010617e3b3155484240bac3f0da8857",
+      "path": "/2018/06/el-cambio-no-viene-hay-que-hacerlo.html"
+    }
+  ],
+  "runId": "7b80a22f-2831-4676-a1c2-bff4ba75205b",
+  "notebookId": "baadbb6783e444d8a9297433060d114f",
+  "status": "PARTIAL",
+  "interpretation": "Three distinct Blogger IDs have zero entries returned for June 2018. Nine exact Arquivo.pt queries returned zero captures for the tested URL and date range. Common Crawl exact queries returned 504 even for the known Wayback control; no absence conclusion. No promotion of historical evidence."
+}
