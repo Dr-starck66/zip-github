@@ -1,0 +1,151 @@
+{
+  "checkedUTC": "2026-12-06T15:47:00.748552+00:00",
+  "commonCrawl": [
+    {
+      "collection": "CC-MAIN-2018-26",
+      "transport": {
+        "status": 503,
+        "url": "https://index.commoncrawl.org/CC-MAIN-2018-26-index?url=%2A.eldiariodelcibao.com%2F2018%2F06%2F%2A&output=json&filter=status%3A200",
+        "bytes": 198,
+        "sha256": "b46f362d4130de7e6d3e0f099ce85cce9764dba8ec18a9533fcdb9f09600ee4e"
+      },
+      "matches": []
+    },
+    {
+      "collection": "CC-MAIN-2018-30",
+      "transport": {
+        "status": 504,
+        "url": "https://index.commoncrawl.org/CC-MAIN-2018-30-index?url=%2A.eldiariodelcibao.com%2F2018%2F06%2F%2A&output=json&filter=status%3A200",
+        "bytes": 168,
+        "sha256": "2b7214512864827a96e72c8d54f2f9e69010617e3b3155484240bac3f0da8857"
+      },
+      "matches": []
+    },
+    {
+      "collection": "CC-MAIN-2018-34",
+      "transport": {
+        "status": 504,
+        "url": "https://index.commoncrawl.org/CC-MAIN-2018-34-index?url=%2A.eldiariodelcibao.com%2F2018%2F06%2F%2A&output=json&filter=status%3A200",
+        "bytes": 168,
+        "sha256": "2b7214512864827a96e72c8d54f2f9e69010617e3b3155484240bac3f0da8857"
+      },
+      "matches": []
+    },
+    {
+      "collection": "CC-MAIN-2018-39",
+      "transport": {
+        "status": 503,
+        "url": "https://index.commoncrawl.org/CC-MAIN-2018-39-index?url=%2A.eldiariodelcibao.com%2F2018%2F06%2F%2A&output=json&filter=status%3A200",
+        "bytes": 198,
+        "sha256": "b46f362d4130de7e6d3e0f099ce85cce9764dba8ec18a9533fcdb9f09600ee4e"
+      },
+      "matches": []
+    },
+    {
+      "collection": "CC-MAIN-2018-43",
+      "transport": {
+        "status": 503,
+        "url": "https://index.commoncrawl.org/CC-MAIN-2018-43-index?url=%2A.eldiariodelcibao.com%2F2018%2F06%2F%2A&output=json&filter=status%3A200",
+        "bytes": 198,
+        "sha256": "b46f362d4130de7e6d3e0f099ce85cce9764dba8ec18a9533fcdb9f09600ee4e"
+      },
+      "matches": []
+    },
+    {
+      "collection": "CC-MAIN-2018-47",
+      "transport": {
+        "status": 503,
+        "url": "https://index.commoncrawl.org/CC-MAIN-2018-47-index?url=%2A.eldiariodelcibao.com%2F2018%2F06%2F%2A&output=json&filter=status%3A200",
+        "bytes": 198,
+        "sha256": "b46f362d4130de7e6d3e0f099ce85cce9764dba8ec18a9533fcdb9f09600ee4e"
+      },
+      "matches": []
+    },
+    {
+      "collection": "CC-MAIN-2018-51",
+      "transport": {
+        "status": 503,
+        "url": "https://index.commoncrawl.org/CC-MAIN-2018-51-index?url=%2A.eldiariodelcibao.com%2F2018%2F06%2F%2A&output=json&filter=status%3A200",
+        "bytes": 198,
+        "sha256": "b46f362d4130de7e6d3e0f099ce85cce9764dba8ec18a9533fcdb9f09600ee4e"
+      },
+      "matches": []
+    },
+    {
+      "collection": "CC-MAIN-2019-04",
+      "transport": {
+        "status": 503,
+        "url": "https://index.commoncrawl.org/CC-MAIN-2019-04-index?url=%2A.eldiariodelcibao.com%2F2018%2F06%2F%2A&output=json&filter=status%3A200",
+        "bytes": 198,
+        "sha256": "b46f362d4130de7e6d3e0f099ce85cce9764dba8ec18a9533fcdb9f09600ee4e"
+      },
+      "matches": []
+    },
+    {
+      "collection": "CC-MAIN-2019-09",
+      "transport": {
+        "status": 503,
+        "url": "https://index.commoncrawl.org/CC-MAIN-2019-09-index?url=%2A.eldiariodelcibao.com%2F2018%2F06%2F%2A&output=json&filter=status%3A200",
+        "bytes": 198,
+        "sha256": "b46f362d4130de7e6d3e0f099ce85cce9764dba8ec18a9533fcdb9f09600ee4e"
+      },
+      "matches": []
+    }
+  ],
+  "alternativeProbes": [
+    {
+      "status": 200,
+      "url": "https://www.soydemao.com/",
+      "bytes": 314478,
+      "sha256": "56215dfcab9f8dccac6cbe394c95192fb47d89ec7df690c05d93cdb28ae2a0e8",
+      "title": "Soydemao.com",
+      "matchedPaths": []
+    },
+    {
+      "status": 200,
+      "url": "https://soydemao.blogspot.com/",
+      "bytes": 33589,
+      "sha256": "e3f0df8abe5d6543496f037e8516f6e6f931ed1a5795adb23a5d6dc6b05258b5",
+      "title": "Mao, Ciudad de los Bellos Atardeceres",
+      "matchedPaths": []
+    },
+    {
+      "status": 200,
+      "url": "https://eldiariodelcibao.blogspot.com/",
+      "bytes": 141384,
+      "sha256": "5ca1affaa555204d16d73ee8f9e19ae45ebc72272f1a7716f4ca7ed8c744c845",
+      "title": "ELDIARIODELCIBAO.com",
+      "matchedPaths": []
+    },
+    {
+      "status": 404,
+      "url": "https://eldiariodelcibao.com/feeds/posts/default/?published-min=2018-06-01T00%3A00%3A00Z&published-max=2018-07-01T00%3A00%3A00Z&max-results=500",
+      "bytes": 190,
+      "sha256": "ad7d37fe3ca79218f2592374b13b6324f35a0cf9c142325daba0069b83c65501"
+    },
+    {
+      "status": 200,
+      "url": "https://arquivo.pt/textsearch?versionHistory=www.eldiariodelcibao.com&maxItems=10",
+      "bytes": 272,
+      "sha256": "cf21ca5c5e71a40071e435e38a65fef2baf70cb6214ee354cfc0206e6d44e228",
+      "title": null,
+      "matchedPaths": []
+    }
+  ],
+  "warc": [],
+  "scope": [
+    "/2018/06/20-anos-de-prision-productor-de-tv.html",
+    "/2018/06/angel-delgado-de-haina-para-la-nba.html",
+    "/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+    "/2018/06/felix-bautista-se-burla-de-estados.html",
+    "/2018/06/los-yankees-otorgan-un-minuto-de.html",
+    "/2018/06/polito-vega-rey-abandonado.html",
+    "/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+    "/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+    "/2018/06/sepultan-restos-del-adolescente-de-15.html"
+  ],
+  "runId": "ecde19e2-a9f4-4e5f-a3b0-921e26f264c4",
+  "notebookId": "ea4411fddb9940c793861f4945f03fa2",
+  "status": "PARTIAL",
+  "interpretation": "Nine Common Crawl indexes returned 503/504; this is transport failure, not evidence of absence. Three candidate homepages returned 200, but article identity and content still require direct verification. No change to original evidence status."
+}

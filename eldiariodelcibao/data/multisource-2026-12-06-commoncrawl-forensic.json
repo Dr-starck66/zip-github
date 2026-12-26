@@ -1,0 +1,1684 @@
+{
+  "utc": "2026-12-06T15:57:21.131273+00:00",
+  "results": [
+    {
+      "path": "/2018/06/20-anos-de-prision-productor-de-tv.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "S7YRAYNYA35YGK3Z3K2NOH3YCTIACU7R",
+        "length": "95857",
+        "offset": "444565463",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676590794.69/warc/CC-MAIN-20180719090301-20180719110301-00197.warc.gz",
+        "captureTimestamp": "20180719094545"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 444565463-444661319/1033177302",
+      "warcSha256": "b7b07e22004e2c3c0183f75ab4ad3c703858f8738e97df2a1d2143187cec3f90",
+      "compressedSha256": "bb26f368f571cc2b9c2871aad387f049c1a812e43f2b792114f9e5988cccde55",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-07-19T09:45:45Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "edecca9744c3586bfae92463d7bc0c70b5ef5d67a3e43cbe5623b8d2c0b155c9",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 45,
+          "hash": "fa71d86f1eaf7a6bf99292b9ccf50f029f78a03e945bd873055f1e562736b9c3",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-05"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/angel-delgado-de-haina-para-la-nba.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "CZL4PZRQAOFHPP7JM2IYC2QDQLIDGEAZ",
+        "length": "94537",
+        "offset": "457398794",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589752.56/warc/CC-MAIN-20180717144908-20180717164908-00371.warc.gz",
+        "captureTimestamp": "20180717153527"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 457398794-457493330/1045476381",
+      "warcSha256": "32077654e6f4d20c1bec233ee3090e4937a5533d18b51894bdfe729dc03ee39e",
+      "compressedSha256": "ae0f2fe5e35814889b64a294694c81123a4842166f53ff35a044373e21c692df",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-07-17T15:35:27Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "eeb360802f4584ec003dcb34474637e87d3b08aa427ca7ecd2fabe7b2f554aaa",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 1,
+          "hash": "e1f57a34e70cf1a79e444e853ab784b9caccb1ccebc79f343ca0d39b47228ee3",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-22"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "JIHNQRWWHQ37FHPNJSIVCQOIGVSWV4JS",
+        "length": "95563",
+        "offset": "436391636",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589892.87/warc/CC-MAIN-20180717183929-20180717203929-00201.warc.gz",
+        "captureTimestamp": "20180717190430"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 436391636-436487198/1031540382",
+      "warcSha256": "ac296e980e0141d4106be296defa9577083086db4cec64d2358e99e7b5103f61",
+      "compressedSha256": "a0efe01c14bca417e0f9099743261ed650548c57a3d5b5a3f3d7ef41c4536b9c",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-07-17T19:04:30Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "5a5d85786b4c6e7852c92e40415aa8f30c9cdb671fd7629f23b728ea2f807907",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 291,
+          "hash": "2551f84266985b2f4d71b630b02f16518b694aecc490ff65ac059bcc2b6ff2c0",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-16"
+      ],
+      "priorDateMatch": null,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/felix-bautista-se-burla-de-estados.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "ZYPIWSE26KBOEACBGZFBUVZCXQSVDI2Y",
+        "length": "94450",
+        "offset": "447686570",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589892.87/warc/CC-MAIN-20180717183929-20180717203929-00570.warc.gz",
+        "captureTimestamp": "20180717184231"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 447686570-447781019/1033286950",
+      "warcSha256": "216a4b38c957ec08c432f51ea421311e879c0dd79e53d47c71360a743e0b4a78",
+      "compressedSha256": "7f32c005e904191e4e9d9371c131583d0de0d49e01a808f56f07437644c54f92",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-07-17T18:42:31Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "dbe76327be11f7f800a4135778bfbb4f23e432b1cfc507249d49d746a99aa819",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 29,
+          "hash": "1fd7e0a4a77d60f71dc547c432e045ffdca827a9bad1a98a5bc401eb63e70e6b",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-13"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/los-yankees-otorgan-un-minuto-de.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "VQJHFUKR2SGFNZKM6DHUSJESTZZLTTKU",
+        "length": "111593",
+        "offset": "433781395",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00303.warc.gz",
+        "captureTimestamp": "20180723173030"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 433781395-433892987/1014997595",
+      "warcSha256": "fe1f86bdefc25d7cc9a6078f754f5d701965ce578ab1ab0865dfe24dab7d39d8",
+      "compressedSha256": "3fa0e28ab3a8887ad5e9ff6e3e03d1868e45fb3a254721a75b381487242d0529",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-07-23T17:30:30Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "ca0cc165131eec5673bbd307ad19ac68e519707abd38776f7a4ed6536de6145a",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 14,
+          "hash": "cfd6fcf18548ca3ee7b9e6fbcb338304626e3930279fb5adaebfb4598bd0c2b6",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-29"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/polito-vega-rey-abandonado.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "KWVMKZ3KY3W3LQD5LP6H3HO4GYQWRSCK",
+        "length": "94520",
+        "offset": "441405636",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589752.56/warc/CC-MAIN-20180717144908-20180717164908-00476.warc.gz",
+        "captureTimestamp": "20180717152944"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 441405636-441500155/1039486997",
+      "warcSha256": "950e98aa60ae592fdf2867eb1f3875148688a436aef680fea0d0d47ef87ec85b",
+      "compressedSha256": "7d28cd5b79c9241f81bc6117d11e3d218533a5630a3d8f11811b8b03a27e6d3b",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-07-17T15:29:44Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "a13af985a228efd6f38f5a0415ad46ab7251d132598ff1ef3442b516f07c6ea4",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "body-selector-0",
+          "words": 48,
+          "hash": "8a87a26bfdea4c24d61ab6f36354c13498cf8110319e264165601823c24398db",
+          "matchesPriorHash": true
+        },
+        {
+          "method": "bounded-byline",
+          "words": 48,
+          "hash": "8a87a26bfdea4c24d61ab6f36354c13498cf8110319e264165601823c24398db",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-28"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": [
+        {
+          "tag": "img",
+          "host": "2.bp.blogspot.com",
+          "urlSha256": "01687a8c76b036ebe06130eb63ed926cf755397fea66e66df75e572f70e84afc"
+        }
+      ]
+    },
+    {
+      "path": "/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "ZOIGUPCQQHVWKQ4R4VVIL3RVWY5RMQ3O",
+        "length": "111935",
+        "offset": "455786027",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00462.warc.gz",
+        "captureTimestamp": "20180723171752"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 455786027-455897961/1055930188",
+      "warcSha256": "ec7ab3a4feca85d23ae219dfa4c72b1ee926d7ac325dfa12561555648567ef77",
+      "compressedSha256": "47f876f559c23129466be971e8988054e38ec9b2978106122bf1c0cca6de348a",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-07-23T17:17:52Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "922afce94fa53f4af681324e048604ee1f327e47d322af2ac58308d64509a616",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 46,
+          "hash": "19f8dceeef12e5bbe8cceb591be700dbad90c3fc207e6cff5a2a1c48deccb003",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-19"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "Y6C4QXC3JPOJ7EA2VRZGGC7IIYMWFN7N",
+        "length": "94310",
+        "offset": "442990654",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676593142.83/warc/CC-MAIN-20180722080925-20180722100925-00252.warc.gz",
+        "captureTimestamp": "20180722085343"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 442990654-443084963/1050227537",
+      "warcSha256": "f04d340488558048710b22b22fbfa260a47dfc09c0249374065184185b0707e5",
+      "compressedSha256": "592431332e4278e18826de09333bbbfe28fbfaf495792b1eb4bfffc460c42aed",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-07-22T08:53:43Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "8c19f35635db53775b7b524a3db3ef7e5b5fd8aa88e0c2fd5056aa3c339cef56",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 0,
+          "hash": null,
+          "matchesPriorHash": false
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-26"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/sepultan-restos-del-adolescente-de-15.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "LFRGBTH5QA4KEHTNPSREAWEN62356SD7",
+        "length": "111813",
+        "offset": "466777929",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00302.warc.gz",
+        "captureTimestamp": "20180723171502"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 466777929-466889741/1070909147",
+      "warcSha256": "3c7cf778ed0bcda9aa364ec1991c1512c71ab1deff0a9798cb8eae8037bd5758",
+      "compressedSha256": "50bb0d55b3f74cc497bcff734553eb21040e4278fc74975950829870e5460897",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-07-23T17:15:02Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "60e1cef09d3199933e8888c2c9053f46c57e4c827aea0cd1d86b4c979af8b04c",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 20,
+          "hash": "ccb0946c255870461fcdb2aa15e19f5f89ede00adc1e879598f0aa243446d23c",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-27"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/20-anos-de-prision-productor-de-tv.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "ILOTOIXOT5WMD5XCAYK36DSYW2FZ7NWJ",
+        "length": "95558",
+        "offset": "317037759",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267162563.97/warc/CC-MAIN-20180925222545-20180926002945-00277.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20180925222825"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 317037759-317133316/953241727",
+      "warcSha256": "851ff93831dc7abeadcd28a292aee46898e35821767f10ab83c89ea5269a2edd",
+      "compressedSha256": "5b11532df745cc0488bf5286fce0e15179fc0bbad6d9792301557771057ed4f2",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-09-25T22:28:25Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "5790415762f3c06735536c0a81dd3f54d8869f34e7ee01de743f2b95445c0822",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 45,
+          "hash": "fa71d86f1eaf7a6bf99292b9ccf50f029f78a03e945bd873055f1e562736b9c3",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-05"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/angel-delgado-de-haina-para-la-nba.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "ZIP5I6OFXP4FK32MEALQS43NDMCLM32V",
+        "length": "94555",
+        "offset": "317063686",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156471.4/warc/CC-MAIN-20180920120835-20180920141235-00291.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180920123930"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 317063686-317158240/933497495",
+      "warcSha256": "7cc3ff80b2bab8168743f38965ac0d4595e479790974c1b76d9fc05de8b57549",
+      "compressedSha256": "105c61f1b59feb6b7dfebe6433634525a75595fa902d2ddc343a1a7aa8304cf6",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-09-20T12:39:30Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "38707c549ed225d364db838106d28d78aa8d2f34cfd0b68a2d49277331e6c331",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 1,
+          "hash": "e1f57a34e70cf1a79e444e853ab784b9caccb1ccebc79f343ca0d39b47228ee3",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-22"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "VCEU4R6E3RICQMC5CGZTKCIBU2CJOS5B",
+        "length": "94504",
+        "offset": "327662424",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156724.6/warc/CC-MAIN-20180921013907-20180921034307-00281.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180921024708"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 327662424-327756927/949174836",
+      "warcSha256": "cd263f8a139db56dd58ca929fe9bb682f09bf7e51d95bfdc085841b896a00346",
+      "compressedSha256": "a469b639f415df3bb64ac20da6b7bf1a838c4d7e75fcc39e7b16f0577b9fc4c8",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-09-21T02:47:08Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "8c833c063c02c6cf897fda041ad1d137452dac502065741337e26ffed21928f9",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 291,
+          "hash": "2551f84266985b2f4d71b630b02f16518b694aecc490ff65ac059bcc2b6ff2c0",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-16"
+      ],
+      "priorDateMatch": null,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/felix-bautista-se-burla-de-estados.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "635JKG4HWWKXS5YPRHT77DDOGR5NGS7N",
+        "length": "94465",
+        "offset": "315045304",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156471.4/warc/CC-MAIN-20180920120835-20180920141235-00250.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180920133203"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 315045304-315139768/945399322",
+      "warcSha256": "b6270f0bf76779b0679076da73f54cb1ba9c652c1b4cecced0904f1314b22d55",
+      "compressedSha256": "644483918c36e3e9e7612523a70c525c35a8c83d7e2d18555c55521af0fd1415",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-09-20T13:32:03Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "dcdb2c22d8840e6bd061cabeed0160f34e4099d5607e1fbae60b2283d43e0798",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 29,
+          "hash": "1fd7e0a4a77d60f71dc547c432e045ffdca827a9bad1a98a5bc401eb63e70e6b",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-13"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/los-yankees-otorgan-un-minuto-de.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "H4KRKRK5UUOSCEZWPOVRQX2RNN6HXI34",
+        "length": "93907",
+        "offset": "318284577",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267155676.21/warc/CC-MAIN-20180918185612-20180918205612-00063.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180918193306"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 318284577-318378483/932218056",
+      "warcSha256": "5ece3b64c4b529eb3102e7d13522b293e04809fdeea271d00b67d1c0108167bb",
+      "compressedSha256": "49cccf451b3e01a41e04eae879a0c04bf99f90ff6d4a783c07082fd04161972a",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-09-18T19:33:06Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "725c0d79216b9f2b0b28428a86305d51f5c7e4b5fdd1e482216282540b37c1c1",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 14,
+          "hash": "cfd6fcf18548ca3ee7b9e6fbcb338304626e3930279fb5adaebfb4598bd0c2b6",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-29"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/polito-vega-rey-abandonado.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "B5A3TZR6QLORU77464KMUTNQOPSDYIW2",
+        "length": "94675",
+        "offset": "317879703",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156192.24/warc/CC-MAIN-20180919102700-20180919122700-00236.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180919103050"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 317879703-317974377/928457176",
+      "warcSha256": "ab95eb0154f8086f87218317436e4ff6b7f88bac8381801fc43a2467a9443d6d",
+      "compressedSha256": "8c8fb9b04a1a50003fca7a69ccd378d48444710600b604fd6fe3cfb003899166",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-09-19T10:30:50Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "f1cc96b2c8f4a53912306a5a5f6375daa7b1deea2f9c08293dbe3e5cbb47ef79",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "body-selector-0",
+          "words": 48,
+          "hash": "8a87a26bfdea4c24d61ab6f36354c13498cf8110319e264165601823c24398db",
+          "matchesPriorHash": true
+        },
+        {
+          "method": "bounded-byline",
+          "words": 48,
+          "hash": "8a87a26bfdea4c24d61ab6f36354c13498cf8110319e264165601823c24398db",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-28"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": [
+        {
+          "tag": "img",
+          "host": "2.bp.blogspot.com",
+          "urlSha256": "01687a8c76b036ebe06130eb63ed926cf755397fea66e66df75e572f70e84afc"
+        }
+      ]
+    },
+    {
+      "path": "/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "UWCYQJ3UGQUS6ZKJVWXFMLE3WAVK2YVL",
+        "length": "102516",
+        "offset": "321718440",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267160842.79/warc/CC-MAIN-20180924224739-20180925005139-00542.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180924225851"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 321718440-321820955/964043257",
+      "warcSha256": "4d5df3b32ebe666ac58a9a4f366d4f7a366510b07ec562ca06f1f41f4eebcb5c",
+      "compressedSha256": "98ebf2a4e02d2d9f17d6c7beedd8b8e049bfcbc8f109b0017cae819ac03c2be5",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-09-24T22:58:51Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "6ed9b169eec44111799075742322cb5effaa77476e61383adf89bbb7663ed530",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 46,
+          "hash": "19f8dceeef12e5bbe8cceb591be700dbad90c3fc207e6cff5a2a1c48deccb003",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-19"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "QSDUPFITTMYBIRPJ4FPWCXGYBH3JEPFX",
+        "length": "100773",
+        "offset": "321226419",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267159160.59/warc/CC-MAIN-20180923055928-20180923080328-00332.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180923062559"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 321226419-321327191/945605959",
+      "warcSha256": "063e80d3b6047d7a3dd770fd7f28c7043906ea5fb8fc861af5233dee20113be0",
+      "compressedSha256": "7da9f2b9d098f30cc6905deeca5ad5e9119100c49936e0a336bab262b7a58e6e",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-09-23T06:25:59Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "e38040f71b8d17b08dc47910c2dcc1331d06c1a05a804641e51a4c71147221cd",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 0,
+          "hash": null,
+          "matchesPriorHash": false
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-26"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/sepultan-restos-del-adolescente-de-15.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "M2JPR7BHHH6T2IXZYIAL6T7OQTFCSIOE",
+        "length": "94118",
+        "offset": "325057540",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267155676.21/warc/CC-MAIN-20180918185612-20180918205612-00062.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180918185908"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 325057540-325151657/956173719",
+      "warcSha256": "0bd5d7f59488d813b21a0c2b2ac4baa6511890360a98e66bd24facff521d7202",
+      "compressedSha256": "074b00e090cbf66d2606a4e8ea173b94601c84e4864c01fcfa06cfcf7c17599b",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-09-18T18:59:08Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "27429045ada4f971e19c74be9c9e6d806cce171eac6c62b43add5272fae8fd5c",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 20,
+          "hash": "ccb0946c255870461fcdb2aa15e19f5f89ede00adc1e879598f0aa243446d23c",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [
+        "2018-06-27"
+      ],
+      "priorDateMatch": true,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/20-anos-de-prision-productor-de-tv.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "T3OU56SR3XYLW4ZOXSUBEX4IBZ7Q4HII",
+        "length": "105450",
+        "offset": "388323135",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039746171.27/warc/CC-MAIN-20181119233342-20181120015342-00277.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181119233534"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 388323135-388428584/1039038107",
+      "warcSha256": "397db2a72f4ef1e971fbda49dd2c34bf246f5a152a032a900a9cebdf70460e26",
+      "compressedSha256": "2f0756d11a6c65bbbb35eb525ff74892feeff03395bd708f123bbfc00687738e",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-11-19T23:35:34Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "8db590639cdc9d9cfec2203b470056c0dc3175968037668d83c7230fbe594edd",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 45,
+          "hash": "fa71d86f1eaf7a6bf99292b9ccf50f029f78a03e945bd873055f1e562736b9c3",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/angel-delgado-de-haina-para-la-nba.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "WEYIX6KPEI7PHWI2JMJQ67IFE4Y3K66G",
+        "length": "99190",
+        "offset": "434230954",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039741578.24/warc/CC-MAIN-20181114020650-20181114042650-00291.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181114023436"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 434230954-434330143/1090924653",
+      "warcSha256": "e6e6126b9d6f371aa2a2e3fde3c13d80cc606b2f24e58684670e18b53fa9c659",
+      "compressedSha256": "1a17144786cf90eaf21128a1ae14be0b82c81302a646f2269056801615e8f196",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-11-14T02:34:36Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "050ae5cbd91fae7690cd5d33a4c93229c26c6304035879e4230614f58ab84d8e",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 934,
+          "hash": "2ebaa987b86b79178406322565755a18f459695e3f28aa1e3a4db53e24b00113",
+          "matchesPriorHash": false
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "E4LBFENO2G6I3YTKSVV2L44FY77LLSXV",
+        "length": "99317",
+        "offset": "392155160",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039746205.96/warc/CC-MAIN-20181122101520-20181122123520-00281.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181122112124"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 392155160-392254476/1041022421",
+      "warcSha256": "a5adb47c3a454aaba3597ae2d8dc996e40be1c3532167651993ecbb4c9a87831",
+      "compressedSha256": "13e9efb7ffce1577a1ba8bcae00b9ae034d4e4f59d87fe3bfb54ba9e95f155ed",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-11-22T11:21:24Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "88f8fd281a36411ba12e47dedc6c88ddee6cae6317b1249e4adc38ef63105651",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 291,
+          "hash": "2551f84266985b2f4d71b630b02f16518b694aecc490ff65ac059bcc2b6ff2c0",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": null,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/felix-bautista-se-burla-de-estados.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "XXXUTXNAS46R7QQA2HEGQYSN7QJQEPUJ",
+        "length": "99079",
+        "offset": "407063226",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039741578.24/warc/CC-MAIN-20181114020650-20181114042650-00250.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181114031952"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 407063226-407162304/1068931716",
+      "warcSha256": "9bffe38d7935b1f61a644748ec85dba470624e0b3244e68074dd0ff7fec49574",
+      "compressedSha256": "0aa5b1e960a6a1c7f57bcc3bd7b60d762c40204c87ca500cbe4decdb8c8c78e9",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-11-14T03:19:52Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "33239a6eb965416f2412ff6ddfc0bb1488a25a767e7269cf682d0d379a9f9fe2",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 29,
+          "hash": "1fd7e0a4a77d60f71dc547c432e045ffdca827a9bad1a98a5bc401eb63e70e6b",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/los-yankees-otorgan-un-minuto-de.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "ICWJS6CTMADIJU2FZULWC5CVSKCTTB3I",
+        "length": "98911",
+        "offset": "420680304",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00063.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181115082559"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 420680304-420779214/1067718108",
+      "warcSha256": "0426d04a7f0aa1906eef05279b6687f7da4bd1a7fc2d893ac263f630047080c9",
+      "compressedSha256": "8b4832c32ab970cbb335eefce9f4a033fc41fbeee0b71e1f3088b4cef12693ad",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-11-15T08:25:59Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "c301883cf4721fa27416c16024256740c82d50ab685e648cf23dfcd914e489c6",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 14,
+          "hash": "cfd6fcf18548ca3ee7b9e6fbcb338304626e3930279fb5adaebfb4598bd0c2b6",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/polito-vega-rey-abandonado.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "57O76B7PWESYXFSCAIXEFHXVLGJON54F",
+        "length": "99202",
+        "offset": "426337132",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00236.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181115075420"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 426337132-426436333/1083297063",
+      "warcSha256": "110aeb5158e01d8ea950c6db0e3d21353956b951a54460b732e8d302b344305d",
+      "compressedSha256": "f7cdb3afb69ec8ed026042366281f349ef6c0c9f1bbd82634de1013b5a693f10",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-11-15T07:54:20Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "3313846da308673f41de3c9abf1d4c3ae0175edd840ac70ff79b3a1bc6e13547",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "body-selector-0",
+          "words": 48,
+          "hash": "8a87a26bfdea4c24d61ab6f36354c13498cf8110319e264165601823c24398db",
+          "matchesPriorHash": true
+        },
+        {
+          "method": "bounded-byline",
+          "words": 48,
+          "hash": "8a87a26bfdea4c24d61ab6f36354c13498cf8110319e264165601823c24398db",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": [
+        {
+          "tag": "img",
+          "host": "2.bp.blogspot.com",
+          "urlSha256": "01687a8c76b036ebe06130eb63ed926cf755397fea66e66df75e572f70e84afc"
+        }
+      ]
+    },
+    {
+      "path": "/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "7VUFD6OAIAYGOQXVMXLIW3TFL2XOMHO4",
+        "length": "99004",
+        "offset": "417187774",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742963.17/warc/CC-MAIN-20181115223739-20181116005739-00332.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181115230155"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 417187774-417286777/1078216488",
+      "warcSha256": "f908f52f6ded9b753a856370356f1024ac9707ac6805066dc8fdc0fbef8187d2",
+      "compressedSha256": "528b24e0c2f181d678f4b8689e0b7488eb0d0a044b01b7f6d960f24eb35084a6",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-11-15T23:01:55Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "d0aac87baa7d6be71e5a69cdf2f0f13870ab13bad0bf1d208cc96ad1dacf61e9",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 0,
+          "hash": null,
+          "matchesPriorHash": false
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/sepultan-restos-del-adolescente-de-15.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "IIGU2FSF3KSVODE3MJMUI4LLTUQQ3TJL",
+        "length": "99108",
+        "offset": "412874037",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00062.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181115075409"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 412874037-412973144/1069042070",
+      "warcSha256": "1d3847b59a5e1fb15c1dc5bb99591a8c85920471a8cc3d4570ed21fa54f0e481",
+      "compressedSha256": "f501b58c6a90e11a6ad95b53f40ef293671c4e78c9b86b17b75d46a4ba6a996b",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-11-15T07:54:09Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "69361d00f10f37bf2fb55a57e0aa0abccaff382658fde5cce4c1bbfe1a29746d",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 20,
+          "hash": "ccb0946c255870461fcdb2aa15e19f5f89ede00adc1e879598f0aa243446d23c",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "KGGEVH3VX34HW7HQQSAUXNL4IPMOLQ4L",
+        "length": "98254",
+        "offset": "373201047",
+        "filename": "crawl-data/CC-MAIN-2018-51/segments/1544376823785.24/warc/CC-MAIN-20181212065445-20181212090945-00462.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181212071410"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 373201047-373299300/1117879431",
+      "warcSha256": "b1a74c6b830c9cccffb66dfbf221aca779b46ff284cbc0c9d2838fa4fd4bf892",
+      "compressedSha256": "b4e03c17303631711315d6106ad57ab5af319b2dd81e691c95aa137c41961334",
+      "priorWarcHashMatch": true,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2018-12-12T07:14:10Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "c70d3d987bbf16f2bb406a44695a950c442b8c902ca602315e9d243328280656",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 46,
+          "hash": "19f8dceeef12e5bbe8cceb591be700dbad90c3fc207e6cff5a2a1c48deccb003",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/20-anos-de-prision-productor-de-tv.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "L2YDEC675JP7VWFMPN7KY6TL22ZLYA6N",
+        "length": "100029",
+        "offset": "291344123",
+        "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583662124.0/warc/CC-MAIN-20190119034320-20190119060320-00197.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20190119034606"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 291344123-291444151/1037067655",
+      "warcSha256": "4e3354f103b4e37559aa4bbdbb6f3dd5aa5f453e5ecdd7b2265f66f35440e3c6",
+      "compressedSha256": "4dc21ae907d0f2022a49ba16e6bf457ed304ab1a64734b81a93a711fb896dd03",
+      "priorWarcHashMatch": null,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2019-01-19T03:46:06Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "6d829490192ec403a892e8203d0d5538a68016c9ebe1c049c95ab40def047b07",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 45,
+          "hash": "fa71d86f1eaf7a6bf99292b9ccf50f029f78a03e945bd873055f1e562736b9c3",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/angel-delgado-de-haina-para-la-nba.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "E4WTFI7RXXFBZHH4ZGH3G6QP2DTHA74V",
+        "length": "99617",
+        "offset": "318013663",
+        "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583656577.40/warc/CC-MAIN-20190116011131-20190116033131-00371.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20190116014347"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 318013663-318113279/1030207105",
+      "warcSha256": "37f4b04c31b46f3d041dcba7a9ce1f9e6cfabdf3aa792d80da03f8b9d62171a4",
+      "compressedSha256": "9bf7345eabeba1aed4d501f225e98bd40e8136deacf488cee8c2147b6ace7a8c",
+      "priorWarcHashMatch": null,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2019-01-16T01:43:47Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "0dae8116ef0bf6e8c0c9569dd4d1ce60dbd1121ef32531b9b8908056345334a6",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 754,
+          "hash": "0ed32f9c597b54dca178733d28ddc0742d180b08614d6ebffffaef54158a2394",
+          "matchesPriorHash": false
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/felix-bautista-se-burla-de-estados.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "NQJC7JAB27FQ3MMUFZOHAHDOPNIQTFYI",
+        "length": "99482",
+        "offset": "302328728",
+        "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583656577.40/warc/CC-MAIN-20190116011131-20190116033131-00570.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20190116023935"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 302328728-302428209/1014986162",
+      "warcSha256": "d2177a27cd49eaf64f5ff56f261d335faaf046d799c6f242b2701c5d956e7475",
+      "compressedSha256": "6ad3411ccad49eb09d7b6a92e6d059ad9e702204406a4c5c138bdb6c86f80230",
+      "priorWarcHashMatch": null,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2019-01-16T02:39:35Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "b4593c4a08d112f7565afd72154ceb00015e9e0a1c38966c95fd86bf4849ea7f",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 29,
+          "hash": "1fd7e0a4a77d60f71dc547c432e045ffdca827a9bad1a98a5bc401eb63e70e6b",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/los-yankees-otorgan-un-minuto-de.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "ZRBB2GWY7YC5RCSHT7MAGBTW2LX4CBDS",
+        "length": "99270",
+        "offset": "294251550",
+        "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583656577.40/warc/CC-MAIN-20190116011131-20190116033131-00303.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20190116015207"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 294251550-294350819/1038148550",
+      "warcSha256": "6685847a92b9e651aa815a80b3f8e383ae6da2ed51141d42a4a5f4324d37b476",
+      "compressedSha256": "54ced937c7e4919b401ce1d38055d97417b13c1a82bc9656b4ed7263de71298e",
+      "priorWarcHashMatch": null,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2019-01-16T01:52:07Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "96e665beb20389bf3b96f746fa48f3cc2b432fb05aa2a26bf9314287834bbe9b",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 14,
+          "hash": "cfd6fcf18548ca3ee7b9e6fbcb338304626e3930279fb5adaebfb4598bd0c2b6",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/polito-vega-rey-abandonado.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "346IPXDE2Z7ZY6FSYGA7HBN6COVBUOXO",
+        "length": "99680",
+        "offset": "289067198",
+        "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583681597.51/warc/CC-MAIN-20190119201117-20190119223117-00476.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20190119201401"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 289067198-289166877/976003258",
+      "warcSha256": "269ef4a284f7788e596c79593185a827d5d26ecef653488fcb6b54a9974b0325",
+      "compressedSha256": "3e9675966aa1cfdb6661dcd38cc0105afc67ed508a0d1269feab5d506cd024e8",
+      "priorWarcHashMatch": null,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2019-01-19T20:14:01Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "1755d4a10926aa0aadea62a0d46c793e1f65f6cbeeeb9ce990685cc42df6cb64",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "body-selector-0",
+          "words": 48,
+          "hash": "8a87a26bfdea4c24d61ab6f36354c13498cf8110319e264165601823c24398db",
+          "matchesPriorHash": true
+        },
+        {
+          "method": "bounded-byline",
+          "words": 48,
+          "hash": "8a87a26bfdea4c24d61ab6f36354c13498cf8110319e264165601823c24398db",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": [
+        {
+          "tag": "img",
+          "host": "2.bp.blogspot.com",
+          "urlSha256": "01687a8c76b036ebe06130eb63ed926cf755397fea66e66df75e572f70e84afc"
+        }
+      ]
+    },
+    {
+      "path": "/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "LCNBIQJGFESQJ2IDNVBMKESHYV52N35J",
+        "length": "99498",
+        "offset": "286428688",
+        "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583681597.51/warc/CC-MAIN-20190119201117-20190119223117-00252.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20190119203835"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 286428688-286528185/999402257",
+      "warcSha256": "f72e73daf76a4678449bba1dc36da70d5e06295f5e25993acac521a9f3cb15da",
+      "compressedSha256": "31ea5b291d3dd8d23e48f93b6c843e231b3534823c96c847781b27bf7f733a8e",
+      "priorWarcHashMatch": null,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2019-01-19T20:38:35Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "16a951b52f4bd3353b3472e1c3832d2ae0ad05d49ef8530a617ac0816062aee9",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 0,
+          "hash": null,
+          "matchesPriorHash": false
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/sepultan-restos-del-adolescente-de-15.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "3VVXX4DIZ7KQZUXWJF5P7HLYDI76TG34",
+        "length": "99582",
+        "offset": "301831268",
+        "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583681597.51/warc/CC-MAIN-20190119201117-20190119223117-00302.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20190119201342"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 301831268-301930849/1028945933",
+      "warcSha256": "bde86bc42aeb2ed7c2ad456276e7ba4f67f64863198a81933598c6509cff5467",
+      "compressedSha256": "d272f5a4d77181bf17a3da47f0a1459f2020f1b0a099475c089bdd9aaf111e08",
+      "priorWarcHashMatch": null,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2019-01-19T20:13:42Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "278c6344208373d7681367428bd2f3b0ae934d87be5a6de88d45b401f805f606",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 20,
+          "hash": "ccb0946c255870461fcdb2aa15e19f5f89ede00adc1e879598f0aa243446d23c",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": false,
+      "bodyMedia": []
+    },
+    {
+      "path": "/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "V577SAIKPAHDB5BGLYA3L5CPSSAYRAXO",
+        "length": "100842",
+        "offset": "353451780",
+        "filename": "crawl-data/CC-MAIN-2019-09/segments/1550247505838.65/warc/CC-MAIN-20190221152543-20190221174543-00201.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20190221163445"
+      },
+      "status": "parsed-original-response",
+      "http": 206,
+      "contentRange": "bytes 353451780-353552621/1035756647",
+      "warcSha256": "d80ed43abaa05f311765e8a61cbc945c87b69dceda6b97a5707b31e90f1e4cbf",
+      "compressedSha256": "87695964cd742b564a4a7177d9f83ad50d87055f18cf0d34383124d37ea3076f",
+      "priorWarcHashMatch": null,
+      "payloadDigestMatch": true,
+      "headerDigestMatch": true,
+      "warcDate": "2019-02-21T16:34:45Z",
+      "truncated": null,
+      "blockDigestMatch": true,
+      "htmlSha256": "80a8d3c591963424f4bd02899cd4ab35dc0c4721494d1ad51fb3df44fc78e6ef",
+      "titleMatch": true,
+      "postScope": {
+        "tag": "div",
+        "class": [
+          "entry"
+        ]
+      },
+      "candidates": [
+        {
+          "method": "bounded-byline",
+          "words": 291,
+          "hash": "2551f84266985b2f4d71b630b02f16518b694aecc490ff65ac059bcc2b6ff2c0",
+          "matchesPriorHash": true
+        }
+      ],
+      "publicationDateCandidates": [],
+      "priorDateMatch": null,
+      "bodyMedia": []
+    }
+  ],
+  "runId": "2afb91f4-ffb0-40fb-aabe-8e3aee9e5435",
+  "notebookId": "63ba68d899644a949240d976ae2b53ab",
+  "interpretation": "Original responses verified against CDX and WARC payload/block digests; no declared truncation. All nine titles and historical dates reproduced. Short/empty bodies and ambiguous long fallback remain separate from editorial completeness. Do not auto-promote evidence."
+}
