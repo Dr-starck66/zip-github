@@ -1,0 +1,2561 @@
+{
+  "utc": "2026-12-06T15:55:08.177946+00:00",
+  "collections": [
+    {
+      "collection": "CC-MAIN-2018-26",
+      "size": 148374006,
+      "ranges": [
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 74186752,
+          "end": 74252287,
+          "http": 206,
+          "contentRange": "bytes 74186752-74252287/148374006",
+          "bytes": 65536,
+          "sha256": "5d78972815031cbeab60113c721ad84c8f0bbcb6324853464d7f1f659175de82"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 37093376,
+          "end": 37158911,
+          "http": 206,
+          "contentRange": "bytes 37093376-37158911/148374006",
+          "bytes": 65536,
+          "sha256": "ad47f1098aa4f07476df68369c8d43f65e50160b7287a816916f11465eaf0d70"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 18546688,
+          "end": 18612223,
+          "http": 206,
+          "contentRange": "bytes 18546688-18612223/148374006",
+          "bytes": 65536,
+          "sha256": "77022a019d749e6b008b52c0b1074bdc44e6ab414e55cb136bbff8110c2a77c7"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 27852800,
+          "end": 27918335,
+          "http": 206,
+          "contentRange": "bytes 27852800-27918335/148374006",
+          "bytes": 65536,
+          "sha256": "85f02cf6418242da5e04e10a038cf4ab091193ce08ef333a365b0ac87ad8f84e"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 32505856,
+          "end": 32571391,
+          "http": 206,
+          "contentRange": "bytes 32505856-32571391/148374006",
+          "bytes": 65536,
+          "sha256": "75dc021ee5a77edde23449deb89906a5539cb81cdcc47bc6d45b348a9f9d354f"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 34799616,
+          "end": 34865151,
+          "http": 206,
+          "contentRange": "bytes 34799616-34865151/148374006",
+          "bytes": 65536,
+          "sha256": "d0e05bd69a55549af95a1dbd8908d9344fb7801739729c22f803fb11a08d7cd7"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 33685504,
+          "end": 33751039,
+          "http": 206,
+          "contentRange": "bytes 33685504-33751039/148374006",
+          "bytes": 65536,
+          "sha256": "f761f03f0a20f3d6c551aa284c1f9662c9c578633d24127a34284b17e3d84820"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 33095680,
+          "end": 33161215,
+          "http": 206,
+          "contentRange": "bytes 33095680-33161215/148374006",
+          "bytes": 65536,
+          "sha256": "5800c921ca1559a8f509d3d3c2831e42448a2f2a1282aecbea0c994deceb5d3d"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 32833536,
+          "end": 32899071,
+          "http": 206,
+          "contentRange": "bytes 32833536-32899071/148374006",
+          "bytes": 65536,
+          "sha256": "fdcf13de4419491987af9508cd3e0d98436c3141920e55aa566f3751d3a43c1e"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 32964608,
+          "end": 33030143,
+          "http": 206,
+          "contentRange": "bytes 32964608-33030143/148374006",
+          "bytes": 65536,
+          "sha256": "76a460aac16eb026cbcbd89418333628f920bb0e676d4173a02e3dff6d5595a6"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 32899072,
+          "end": 32964607,
+          "http": 206,
+          "contentRange": "bytes 32899072-32964607/148374006",
+          "bytes": 65536,
+          "sha256": "6d72f987df8fa0566f291a98cc0c482dd940c4c2e06a821341860d2419e0ef8b"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cluster.idx",
+          "start": 32768000,
+          "end": 32964607,
+          "http": 206,
+          "contentRange": "bytes 32768000-32964607/148374006",
+          "bytes": 196608,
+          "sha256": "8565ae87b8b6f835ddbf1da13a4ac630750fe06d19d6155ab9034276dfa4901a"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-26/indexes/cdx-00066.gz",
+          "start": 917820467,
+          "end": 918042781,
+          "http": 206,
+          "contentRange": "bytes 917820467-918042781/943697893",
+          "bytes": 222315,
+          "sha256": "4d5b0ef7ad2ccf359a78f13ebf20b7088aae2f14a728eff4cad488fa9a737f12"
+        }
+      ],
+      "blocks": [
+        {
+          "shard": "cdx-00066.gz",
+          "offset": 917820467,
+          "length": 222315,
+          "entries": 3000,
+          "targetEntries": 0
+        }
+      ],
+      "matches": [],
+      "boundaryKeys": [
+        "com,eldiariodelcibao)/2018/03/3-de-los-ex-hombres-de-confianza-de.html 20180619025734",
+        "com,eldiariodemihogar)/2016/08/gratis-revista-lego-por-2-anos.html 20180623021436"
+      ],
+      "selectedBlocks": 1,
+      "status": "scanned"
+    },
+    {
+      "collection": "CC-MAIN-2018-30",
+      "size": 163428817,
+      "ranges": [
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 81723392,
+          "end": 81788927,
+          "http": 206,
+          "contentRange": "bytes 81723392-81788927/163428817",
+          "bytes": 65536,
+          "sha256": "2ece3ba746f244f58bbc09269fd0c00dc23baefba74610615016d8754db68fbf"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 40828928,
+          "end": 40894463,
+          "http": 206,
+          "contentRange": "bytes 40828928-40894463/163428817",
+          "bytes": 65536,
+          "sha256": "01cc8c5874bb9e195120c3f162085fb4710cf862e89aae5a62ee875a4c0e1bd0"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 61276160,
+          "end": 61341695,
+          "http": 206,
+          "contentRange": "bytes 61276160-61341695/163428817",
+          "bytes": 65536,
+          "sha256": "375c13cc5f38fc24519be1cfd50a19075ce9b98ebd81f6aeb0b329111bf5f3ee"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 51052544,
+          "end": 51118079,
+          "http": 206,
+          "contentRange": "bytes 51052544-51118079/163428817",
+          "bytes": 65536,
+          "sha256": "532b9f35122fcfcb739530d3b4e15afe396f3eb116552dba4974ffc633aab9fe"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 45940736,
+          "end": 46006271,
+          "http": 206,
+          "contentRange": "bytes 45940736-46006271/163428817",
+          "bytes": 65536,
+          "sha256": "b311216fb7686b535e35a9d5650c0afdb7dad3af41f98e2294740b955a7ef711"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 43384832,
+          "end": 43450367,
+          "http": 206,
+          "contentRange": "bytes 43384832-43450367/163428817",
+          "bytes": 65536,
+          "sha256": "46e7984eb8238c5a8d44b606aaab2304286b826c37591820ee9868ccdc568037"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 42139648,
+          "end": 42205183,
+          "http": 206,
+          "contentRange": "bytes 42139648-42205183/163428817",
+          "bytes": 65536,
+          "sha256": "28ed368f96f59dddca3f485c569ed5794deaaeb576ad8dd6d4d5622782c51e0a"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 41484288,
+          "end": 41549823,
+          "http": 206,
+          "contentRange": "bytes 41484288-41549823/163428817",
+          "bytes": 65536,
+          "sha256": "8c38b01fa5b02e7754d2d230b734dd002247724b4c915ba914d6787fcec86688"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 41811968,
+          "end": 41877503,
+          "http": 206,
+          "contentRange": "bytes 41811968-41877503/163428817",
+          "bytes": 65536,
+          "sha256": "e2807cf6e3b23a5a7de1906e996b6ea6cb53cd30abc63d94cab8383677def4ae"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 41680896,
+          "end": 41746431,
+          "http": 206,
+          "contentRange": "bytes 41680896-41746431/163428817",
+          "bytes": 65536,
+          "sha256": "58e4d1eb914009c4d72046077357149e167f17fb5c5ef5a209482a955d54348f"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 41746432,
+          "end": 41811967,
+          "http": 206,
+          "contentRange": "bytes 41746432-41811967/163428817",
+          "bytes": 65536,
+          "sha256": "8e5750206791a593e8968593352b326e54ebd7e9a14ccf8c19d2352ecbd95e84"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cluster.idx",
+          "start": 41615360,
+          "end": 41811967,
+          "http": 206,
+          "contentRange": "bytes 41615360-41811967/163428817",
+          "bytes": 196608,
+          "sha256": "9a8bc13e75d0444385cbc5e4bdcd95ee0d46409f1634a10d2af68680158812c1"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-30/indexes/cdx-00078.gz",
+          "start": 796934899,
+          "end": 797162081,
+          "http": 206,
+          "contentRange": "bytes 796934899-797162081/895833688",
+          "bytes": 227183,
+          "sha256": "6c79b1ec2286e6ab9d0f2734b4fc834354c57e3a6d71cfb7371fe25737550d13"
+        }
+      ],
+      "blocks": [
+        {
+          "shard": "cdx-00078.gz",
+          "offset": 796934899,
+          "length": 227183,
+          "entries": 3000,
+          "targetEntries": 585
+        }
+      ],
+      "matches": [
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "S7YRAYNYA35YGK3Z3K2NOH3YCTIACU7R",
+          "length": "95857",
+          "offset": "444565463",
+          "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676590794.69/warc/CC-MAIN-20180719090301-20180719110301-00197.warc.gz",
+          "captureTimestamp": "20180719094545"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "CZL4PZRQAOFHPP7JM2IYC2QDQLIDGEAZ",
+          "length": "94537",
+          "offset": "457398794",
+          "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589752.56/warc/CC-MAIN-20180717144908-20180717164908-00371.warc.gz",
+          "captureTimestamp": "20180717153527"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "JIHNQRWWHQ37FHPNJSIVCQOIGVSWV4JS",
+          "length": "95563",
+          "offset": "436391636",
+          "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589892.87/warc/CC-MAIN-20180717183929-20180717203929-00201.warc.gz",
+          "captureTimestamp": "20180717190430"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "ZYPIWSE26KBOEACBGZFBUVZCXQSVDI2Y",
+          "length": "94450",
+          "offset": "447686570",
+          "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589892.87/warc/CC-MAIN-20180717183929-20180717203929-00570.warc.gz",
+          "captureTimestamp": "20180717184231"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "VQJHFUKR2SGFNZKM6DHUSJESTZZLTTKU",
+          "length": "111593",
+          "offset": "433781395",
+          "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00303.warc.gz",
+          "captureTimestamp": "20180723173030"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "KWVMKZ3KY3W3LQD5LP6H3HO4GYQWRSCK",
+          "length": "94520",
+          "offset": "441405636",
+          "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589752.56/warc/CC-MAIN-20180717144908-20180717164908-00476.warc.gz",
+          "captureTimestamp": "20180717152944"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "ZOIGUPCQQHVWKQ4R4VVIL3RVWY5RMQ3O",
+          "length": "111935",
+          "offset": "455786027",
+          "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00462.warc.gz",
+          "captureTimestamp": "20180723171752"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "Y6C4QXC3JPOJ7EA2VRZGGC7IIYMWFN7N",
+          "length": "94310",
+          "offset": "442990654",
+          "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676593142.83/warc/CC-MAIN-20180722080925-20180722100925-00252.warc.gz",
+          "captureTimestamp": "20180722085343"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "LFRGBTH5QA4KEHTNPSREAWEN62356SD7",
+          "length": "111813",
+          "offset": "466777929",
+          "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00302.warc.gz",
+          "captureTimestamp": "20180723171502"
+        }
+      ],
+      "boundaryKeys": [
+        "com,eldiariodelcibao)/2018/02/el-cantante-mexicano-jose-jose-llego.html 20180722143646",
+        "com,eldiariodelfindelmundo)/noticias/2017/12/07/75026-pino-inauguro-el-centro-cultural-social-y-politico-nueva-argentina 20180720044120"
+      ],
+      "selectedBlocks": 1,
+      "status": "scanned"
+    },
+    {
+      "collection": "CC-MAIN-2018-34",
+      "size": 136656036,
+      "ranges": [
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 68354048,
+          "end": 68419583,
+          "http": 206,
+          "contentRange": "bytes 68354048-68419583/136656036",
+          "bytes": 65536,
+          "sha256": "fd030ea8e5bd05b3a66631553e756ba59d98c062044ef114812290ccf7079005"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 34144256,
+          "end": 34209791,
+          "http": 206,
+          "contentRange": "bytes 34144256-34209791/136656036",
+          "bytes": 65536,
+          "sha256": "649bb754414a58b9015dd1fcdbe909858b59cda755940c189cc9ef7a92dfaced"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 17039360,
+          "end": 17104895,
+          "http": 206,
+          "contentRange": "bytes 17039360-17104895/136656036",
+          "bytes": 65536,
+          "sha256": "cbd2ad22b3c3e2a2767c0cc7ebc1e3e109b3cc2d3c97e89129e293f022891491"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 25624576,
+          "end": 25690111,
+          "http": 206,
+          "contentRange": "bytes 25624576-25690111/136656036",
+          "bytes": 65536,
+          "sha256": "afaa5c2105fb099083e16ca9845e6e4afc559794e3acbab46906b60caf144cb1"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 29884416,
+          "end": 29949951,
+          "http": 206,
+          "contentRange": "bytes 29884416-29949951/136656036",
+          "bytes": 65536,
+          "sha256": "b299992fbb840a1b1f70a63ee15a1bd8bc7af98c795eec326745ae1ff42547cc"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 27787264,
+          "end": 27852799,
+          "http": 206,
+          "contentRange": "bytes 27787264-27852799/136656036",
+          "bytes": 65536,
+          "sha256": "ed23dadbc836ac3314c320b74c09294d99475f3d4eb00d26d4ce7991c4fada2d"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 28835840,
+          "end": 28901375,
+          "http": 206,
+          "contentRange": "bytes 28835840-28901375/136656036",
+          "bytes": 65536,
+          "sha256": "ac1c99faec93aae5c8eb2c6a7f94b9c0195aacb0a6578addfb1863d36062d84b"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 28311552,
+          "end": 28377087,
+          "http": 206,
+          "contentRange": "bytes 28311552-28377087/136656036",
+          "bytes": 65536,
+          "sha256": "8e0be39f084a31d82fbee5a3dbed131140b9a98a32089611b0ba4806b74419b2"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 28049408,
+          "end": 28114943,
+          "http": 206,
+          "contentRange": "bytes 28049408-28114943/136656036",
+          "bytes": 65536,
+          "sha256": "fb597b9950a5f1222c89c623ddd754158235977042658964bb2313194b837954"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 27918336,
+          "end": 27983871,
+          "http": 206,
+          "contentRange": "bytes 27918336-27983871/136656036",
+          "bytes": 65536,
+          "sha256": "e789d8913a56564fd2ac97c899566712405e1f5a943671b65446315589a1fcb8"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 27983872,
+          "end": 28049407,
+          "http": 206,
+          "contentRange": "bytes 27983872-28049407/136656036",
+          "bytes": 65536,
+          "sha256": "08adca24c8b3db7e82d3b656eaab887b0a4b9690f1ed8b2d417cbc1efd7c7327"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cluster.idx",
+          "start": 27852800,
+          "end": 28049407,
+          "http": 206,
+          "contentRange": "bytes 27852800-28049407/136656036",
+          "bytes": 196608,
+          "sha256": "fe3e87edce451b8712cfeecec5573d4774c0631a6646d21096a78479a0df4913"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-34/indexes/cdx-00062.gz",
+          "start": 727945436,
+          "end": 728149107,
+          "http": 206,
+          "contentRange": "bytes 727945436-728149107/867471255",
+          "bytes": 203672,
+          "sha256": "7761d29bc787fe65b3528598dae41213ed7c328a1effef01dd0994ac96dc4c8d"
+        }
+      ],
+      "blocks": [
+        {
+          "shard": "cdx-00062.gz",
+          "offset": 727945436,
+          "length": 203672,
+          "entries": 3000,
+          "targetEntries": 0
+        }
+      ],
+      "matches": [],
+      "boundaryKeys": [
+        "com,eldiariodelcibao)/2018/04/policia-nacional-dice-que-kairon-estaba.html 20180816041647",
+        "com,eldiariodelnarco)/2016/04/videobalacera-y-ataque-federales-de.html 20180821154108"
+      ],
+      "selectedBlocks": 1,
+      "status": "scanned"
+    },
+    {
+      "collection": "CC-MAIN-2018-39",
+      "size": 142800524,
+      "ranges": [
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 71368704,
+          "end": 71434239,
+          "http": 206,
+          "contentRange": "bytes 71368704-71434239/142800524",
+          "bytes": 65536,
+          "sha256": "10c4d1b2e379c5e2f802905d65dc54d8bb9a727d0eeb166d1cf85461a128be48"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 35651584,
+          "end": 35717119,
+          "http": 206,
+          "contentRange": "bytes 35651584-35717119/142800524",
+          "bytes": 65536,
+          "sha256": "5124d5f62158667c02439fdca701ccc66c59b4c8ab37f806ac00c84d01ad01a3"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 17825792,
+          "end": 17891327,
+          "http": 206,
+          "contentRange": "bytes 17825792-17891327/142800524",
+          "bytes": 65536,
+          "sha256": "739fce35c9f5d9ccb73b11f41e3c02fadf597757fcf8b5d64bc1034825dfbfbe"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 26738688,
+          "end": 26804223,
+          "http": 206,
+          "contentRange": "bytes 26738688-26804223/142800524",
+          "bytes": 65536,
+          "sha256": "78eb37ea6a761013f15cdf332e1eb521f28e0e559e509ace8cf05e40f293c6be"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 31195136,
+          "end": 31260671,
+          "http": 206,
+          "contentRange": "bytes 31195136-31260671/142800524",
+          "bytes": 65536,
+          "sha256": "2ec1220eff40d39b2fa5eeeacead72c8cdbe2d79caaeafbfbbc01d5600f7f14b"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 28966912,
+          "end": 29032447,
+          "http": 206,
+          "contentRange": "bytes 28966912-29032447/142800524",
+          "bytes": 65536,
+          "sha256": "312d646ef151064e937e1f91fe00b7851a6bef20bef6ebb6ad248aa16ff4f3a1"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 30081024,
+          "end": 30146559,
+          "http": 206,
+          "contentRange": "bytes 30081024-30146559/142800524",
+          "bytes": 65536,
+          "sha256": "de14b5781ff846413eb7f50731aaded59627c6f8d1fb0636bd9276828243bb65"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 29556736,
+          "end": 29622271,
+          "http": 206,
+          "contentRange": "bytes 29556736-29622271/142800524",
+          "bytes": 65536,
+          "sha256": "5a47bdf72cfe820332388de2ddb6c417d9bb3788ad65366ade9406dadfbb5f33"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 29294592,
+          "end": 29360127,
+          "http": 206,
+          "contentRange": "bytes 29294592-29360127/142800524",
+          "bytes": 65536,
+          "sha256": "f8e74a8c2dd452f636f9937ed25e4c88e2463e3ef3491c9e5e1d16232f3193a2"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 29425664,
+          "end": 29491199,
+          "http": 206,
+          "contentRange": "bytes 29425664-29491199/142800524",
+          "bytes": 65536,
+          "sha256": "fe859ce37bcf3d9e307f456ddb032ad09ec2280a09a832f220b048103cbff367"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 29491200,
+          "end": 29556735,
+          "http": 206,
+          "contentRange": "bytes 29491200-29556735/142800524",
+          "bytes": 65536,
+          "sha256": "bb711eadb1c99b5482a434fc90b768fea44f3942897bebd5894213c81c776728"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cluster.idx",
+          "start": 29360128,
+          "end": 29556735,
+          "http": 206,
+          "contentRange": "bytes 29360128-29556735/142800524",
+          "bytes": 196608,
+          "sha256": "20ed4b8aa7ab5d4e9f54b15a942c30e8502b733d7bad2c42922572ffe5e4c18a"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-39/indexes/cdx-00062.gz",
+          "start": 751566535,
+          "end": 751766655,
+          "http": 206,
+          "contentRange": "bytes 751566535-751766655/770643463",
+          "bytes": 200121,
+          "sha256": "daceb8fbfede88a3688c5c3a26c8c3a5a1e702adc1d4e3c5d2a380dbb71ce0ed"
+        }
+      ],
+      "blocks": [
+        {
+          "shard": "cdx-00062.gz",
+          "offset": 751566535,
+          "length": 200121,
+          "entries": 3000,
+          "targetEntries": 585
+        }
+      ],
+      "matches": [
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "ILOTOIXOT5WMD5XCAYK36DSYW2FZ7NWJ",
+          "length": "95558",
+          "offset": "317037759",
+          "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267162563.97/warc/CC-MAIN-20180925222545-20180926002945-00277.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20180925222825"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "ZIP5I6OFXP4FK32MEALQS43NDMCLM32V",
+          "length": "94555",
+          "offset": "317063686",
+          "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156471.4/warc/CC-MAIN-20180920120835-20180920141235-00291.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa,eng",
+          "captureTimestamp": "20180920123930"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "VCEU4R6E3RICQMC5CGZTKCIBU2CJOS5B",
+          "length": "94504",
+          "offset": "327662424",
+          "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156724.6/warc/CC-MAIN-20180921013907-20180921034307-00281.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa,eng",
+          "captureTimestamp": "20180921024708"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "635JKG4HWWKXS5YPRHT77DDOGR5NGS7N",
+          "length": "94465",
+          "offset": "315045304",
+          "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156471.4/warc/CC-MAIN-20180920120835-20180920141235-00250.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa,eng",
+          "captureTimestamp": "20180920133203"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "H4KRKRK5UUOSCEZWPOVRQX2RNN6HXI34",
+          "length": "93907",
+          "offset": "318284577",
+          "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267155676.21/warc/CC-MAIN-20180918185612-20180918205612-00063.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa,eng",
+          "captureTimestamp": "20180918193306"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "B5A3TZR6QLORU77464KMUTNQOPSDYIW2",
+          "length": "94675",
+          "offset": "317879703",
+          "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156192.24/warc/CC-MAIN-20180919102700-20180919122700-00236.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa,eng",
+          "captureTimestamp": "20180919103050"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "UWCYQJ3UGQUS6ZKJVWXFMLE3WAVK2YVL",
+          "length": "102516",
+          "offset": "321718440",
+          "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267160842.79/warc/CC-MAIN-20180924224739-20180925005139-00542.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa,eng",
+          "captureTimestamp": "20180924225851"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "QSDUPFITTMYBIRPJ4FPWCXGYBH3JEPFX",
+          "length": "100773",
+          "offset": "321226419",
+          "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267159160.59/warc/CC-MAIN-20180923055928-20180923080328-00332.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa,eng",
+          "captureTimestamp": "20180923062559"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "M2JPR7BHHH6T2IXZYIAL6T7OQTFCSIOE",
+          "length": "94118",
+          "offset": "325057540",
+          "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267155676.21/warc/CC-MAIN-20180918185612-20180918205612-00062.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa,eng",
+          "captureTimestamp": "20180918185908"
+        }
+      ],
+      "boundaryKeys": [
+        "com,eldiariodelcibao)/2018/05/fiscalia-arresta-al-exfuncionario-donni.html 20180919004930",
+        "com,eldiariodelfindelmundo)/busqueda?buscar=disconformidad 20180918185732"
+      ],
+      "selectedBlocks": 1,
+      "status": "scanned"
+    },
+    {
+      "collection": "CC-MAIN-2018-43",
+      "size": 147185742,
+      "ranges": [
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 73596928,
+          "end": 73662463,
+          "http": 206,
+          "contentRange": "bytes 73596928-73662463/147185742",
+          "bytes": 65536,
+          "sha256": "f3a55f243fc02f341d2daf1cd9015aba33be7c98383e73a4b05f19ef5b7a8d2d"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 36765696,
+          "end": 36831231,
+          "http": 206,
+          "contentRange": "bytes 36765696-36831231/147185742",
+          "bytes": 65536,
+          "sha256": "bd345e72c54558801f4da2d944b9f4eb59349a0c5fa4a416f17a17b0a0ca7c1d"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 18350080,
+          "end": 18415615,
+          "http": 206,
+          "contentRange": "bytes 18350080-18415615/147185742",
+          "bytes": 65536,
+          "sha256": "bce3d7c2ae9269f79ece04001d88bf24e65ef642271cbfe93dff16900e2f5b7a"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 27590656,
+          "end": 27656191,
+          "http": 206,
+          "contentRange": "bytes 27590656-27656191/147185742",
+          "bytes": 65536,
+          "sha256": "1d38776956730cc5b5c4d98b08563b1f1f2035c01bd27d03ebeb74f8d8488c25"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 32178176,
+          "end": 32243711,
+          "http": 206,
+          "contentRange": "bytes 32178176-32243711/147185742",
+          "bytes": 65536,
+          "sha256": "89edd52fd0283907e45104046f8ddb03727f971d8470f0935420bfd6e4ccbd36"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 29884416,
+          "end": 29949951,
+          "http": 206,
+          "contentRange": "bytes 29884416-29949951/147185742",
+          "bytes": 65536,
+          "sha256": "18cbd674028dfd5861d28a755488886c66e6f2756c64549c3b50e4c027bb4c9d"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 31064064,
+          "end": 31129599,
+          "http": 206,
+          "contentRange": "bytes 31064064-31129599/147185742",
+          "bytes": 65536,
+          "sha256": "a1c4648e7a7c1c4f117b9b2ad73c6fed240a13fd999198c56aee76c6f9f2029c"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 30474240,
+          "end": 30539775,
+          "http": 206,
+          "contentRange": "bytes 30474240-30539775/147185742",
+          "bytes": 65536,
+          "sha256": "504f4360768534084be1ca368e3a85ddc1d997c9ddd9596e810177470642973d"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 30212096,
+          "end": 30277631,
+          "http": 206,
+          "contentRange": "bytes 30212096-30277631/147185742",
+          "bytes": 65536,
+          "sha256": "21c3c82b4a057a0ebe02b84c201d28d693919c828a95d0b4c34e9f64e25e7e06"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 30081024,
+          "end": 30146559,
+          "http": 206,
+          "contentRange": "bytes 30081024-30146559/147185742",
+          "bytes": 65536,
+          "sha256": "11042ed3cdfabef8d5152798d2ac4cc3bb631e2fb6c2210e0448ed7306d701cd"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 30146560,
+          "end": 30212095,
+          "http": 206,
+          "contentRange": "bytes 30146560-30212095/147185742",
+          "bytes": 65536,
+          "sha256": "e7355783ae7115cb877d869572669e1cd8ced405eb9f8e55fbfc6a23d280a5f1"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cluster.idx",
+          "start": 30081024,
+          "end": 30277631,
+          "http": 206,
+          "contentRange": "bytes 30081024-30277631/147185742",
+          "bytes": 196608,
+          "sha256": "43dd4c2459e3959a076a83ff53e86f6d593f7e654812c58d26be75f6663e4850"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-43/indexes/cdx-00061.gz",
+          "start": 156746818,
+          "end": 156943552,
+          "http": 206,
+          "contentRange": "bytes 156746818-156943552/1005692542",
+          "bytes": 196735,
+          "sha256": "2da7991f515ff329f6048a5558c25846b36154008f6ed4303d1809c1c9840f3e"
+        }
+      ],
+      "blocks": [
+        {
+          "shard": "cdx-00061.gz",
+          "offset": 156746818,
+          "length": 196735,
+          "entries": 3000,
+          "targetEntries": 0
+        }
+      ],
+      "matches": [],
+      "boundaryKeys": [
+        "com,eldiariodelcibao)/2018/01/muere-intoxicada-mientras-tenia.html 20181022051312",
+        "com,eldiariodelfindelmundo)/busqueda?buscar=gas+natural 20181018202028"
+      ],
+      "selectedBlocks": 1,
+      "status": "scanned"
+    },
+    {
+      "collection": "CC-MAIN-2018-47",
+      "size": 128716719,
+      "ranges": [
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 64356352,
+          "end": 64421887,
+          "http": 206,
+          "contentRange": "bytes 64356352-64421887/128716719",
+          "bytes": 65536,
+          "sha256": "819038951c4b7329e4d9f3a9b09fd65242b759575e5ca4159f3424cd51db8be6"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 32178176,
+          "end": 32243711,
+          "http": 206,
+          "contentRange": "bytes 32178176-32243711/128716719",
+          "bytes": 65536,
+          "sha256": "828cb7848be6a92aa56e2a111b75255f9c313a1a825b64394f3c8905b557b3b1"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 16056320,
+          "end": 16121855,
+          "http": 206,
+          "contentRange": "bytes 16056320-16121855/128716719",
+          "bytes": 65536,
+          "sha256": "537fe8de77948881495beb966694951a8947d547e1ceed590b929fa40d9dec5e"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 24117248,
+          "end": 24182783,
+          "http": 206,
+          "contentRange": "bytes 24117248-24182783/128716719",
+          "bytes": 65536,
+          "sha256": "41138e4b82b5bc27ce5082eabf7ea7c01410ef416f95e9520feb9a27d7130fe2"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 28180480,
+          "end": 28246015,
+          "http": 206,
+          "contentRange": "bytes 28180480-28246015/128716719",
+          "bytes": 65536,
+          "sha256": "adf8fefd050705213ba888358dac6a73c0f567d5912535784229cbb7b9e6cfe2"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 26148864,
+          "end": 26214399,
+          "http": 206,
+          "contentRange": "bytes 26148864-26214399/128716719",
+          "bytes": 65536,
+          "sha256": "374a106d43becda803ae00e7effd229f67f303d0923288ec6e4da836d5fcb680"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 27197440,
+          "end": 27262975,
+          "http": 206,
+          "contentRange": "bytes 27197440-27262975/128716719",
+          "bytes": 65536,
+          "sha256": "2ca732faa6cbb121f7f005b6763290787961d7264fac228bbfb90814747f5a3b"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 26673152,
+          "end": 26738687,
+          "http": 206,
+          "contentRange": "bytes 26673152-26738687/128716719",
+          "bytes": 65536,
+          "sha256": "7e4f8734f6e7867df97d72090015007978554fb7554f4a46010492cab584efac"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 26411008,
+          "end": 26476543,
+          "http": 206,
+          "contentRange": "bytes 26411008-26476543/128716719",
+          "bytes": 65536,
+          "sha256": "626123d9483e2f831bce6af2a26602c6a73db514b2927639da58b7e85da7f69d"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 26279936,
+          "end": 26345471,
+          "http": 206,
+          "contentRange": "bytes 26279936-26345471/128716719",
+          "bytes": 65536,
+          "sha256": "570a53df24d6a5fa75f0119be04de9863d4327072490d467b49a625bc669c658"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 26214400,
+          "end": 26279935,
+          "http": 206,
+          "contentRange": "bytes 26214400-26279935/128716719",
+          "bytes": 65536,
+          "sha256": "cbfbf41d439eea37d943dec39f7fe003f3d92944ef88670a53beec7592b50aac"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cluster.idx",
+          "start": 26083328,
+          "end": 26279935,
+          "http": 206,
+          "contentRange": "bytes 26083328-26279935/128716719",
+          "bytes": 196608,
+          "sha256": "30150d97f7a668bb19470e5d9c522268c84f3186784b759f81b5d155b2522e2c"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-47/indexes/cdx-00060.gz",
+          "start": 440621531,
+          "end": 440870991,
+          "http": 206,
+          "contentRange": "bytes 440621531-440870991/743890931",
+          "bytes": 249461,
+          "sha256": "5e7c28b4f66c357719224d2aae0bace1a9cba72ee22d72b7fe0f6378f532cdfe"
+        }
+      ],
+      "blocks": [
+        {
+          "shard": "cdx-00060.gz",
+          "offset": 440621531,
+          "length": 249461,
+          "entries": 3000,
+          "targetEntries": 582
+        }
+      ],
+      "matches": [
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "T3OU56SR3XYLW4ZOXSUBEX4IBZ7Q4HII",
+          "length": "105450",
+          "offset": "388323135",
+          "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039746171.27/warc/CC-MAIN-20181119233342-20181120015342-00277.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20181119233534"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "WEYIX6KPEI7PHWI2JMJQ67IFE4Y3K66G",
+          "length": "99190",
+          "offset": "434230954",
+          "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039741578.24/warc/CC-MAIN-20181114020650-20181114042650-00291.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20181114023436"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "E4LBFENO2G6I3YTKSVV2L44FY77LLSXV",
+          "length": "99317",
+          "offset": "392155160",
+          "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039746205.96/warc/CC-MAIN-20181122101520-20181122123520-00281.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20181122112124"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "XXXUTXNAS46R7QQA2HEGQYSN7QJQEPUJ",
+          "length": "99079",
+          "offset": "407063226",
+          "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039741578.24/warc/CC-MAIN-20181114020650-20181114042650-00250.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20181114031952"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "ICWJS6CTMADIJU2FZULWC5CVSKCTTB3I",
+          "length": "98911",
+          "offset": "420680304",
+          "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00063.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20181115082559"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "57O76B7PWESYXFSCAIXEFHXVLGJON54F",
+          "length": "99202",
+          "offset": "426337132",
+          "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00236.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20181115075420"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "7VUFD6OAIAYGOQXVMXLIW3TFL2XOMHO4",
+          "length": "99004",
+          "offset": "417187774",
+          "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742963.17/warc/CC-MAIN-20181115223739-20181116005739-00332.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20181115230155"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "IIGU2FSF3KSVODE3MJMUI4LLTUQQ3TJL",
+          "length": "99108",
+          "offset": "412874037",
+          "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00062.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20181115075409"
+        }
+      ],
+      "boundaryKeys": [
+        "com,eldiariodelcibao)/2018/05/nino-de-4-anos-en-estado-grave-tras-ser.html 20181114032954",
+        "com,eldiariodelfindelmundo)/noticias/2011/09/11/38093-se-inicia-seminario-sobre-antartida-con-una-disertacion-por-los-50-anos-del-tratado-antartico 20181117030749"
+      ],
+      "selectedBlocks": 1,
+      "status": "scanned"
+    },
+    {
+      "collection": "CC-MAIN-2018-51",
+      "size": 149109429,
+      "ranges": [
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 74579968,
+          "end": 74645503,
+          "http": 206,
+          "contentRange": "bytes 74579968-74645503/149109429",
+          "bytes": 65536,
+          "sha256": "fefc2192fb12e1c1d6820691da615e09af68e65e2b9d76cbc7359da218a55d96"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 37289984,
+          "end": 37355519,
+          "http": 206,
+          "contentRange": "bytes 37289984-37355519/149109429",
+          "bytes": 65536,
+          "sha256": "6d2c47c48354888cae51d7c8c4d3a4eaef80a95d31711bd75da92ed0c5f4bd62"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 18612224,
+          "end": 18677759,
+          "http": 206,
+          "contentRange": "bytes 18612224-18677759/149109429",
+          "bytes": 65536,
+          "sha256": "7c912b63e03f6303b5c7c673361885b1c0493f2544409242969c357d284ca03f"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 27983872,
+          "end": 28049407,
+          "http": 206,
+          "contentRange": "bytes 27983872-28049407/149109429",
+          "bytes": 65536,
+          "sha256": "14539b7b0631b5e089bdc23894823711220343526aea481b8da0bea0118edac3"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 32636928,
+          "end": 32702463,
+          "http": 206,
+          "contentRange": "bytes 32636928-32702463/149109429",
+          "bytes": 65536,
+          "sha256": "ffdd92f904557dc5b5335e1adbc1af3b3221f1f9505484b8238261392f173884"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 30343168,
+          "end": 30408703,
+          "http": 206,
+          "contentRange": "bytes 30343168-30408703/149109429",
+          "bytes": 65536,
+          "sha256": "94e46b86d73d638af6fdae15d479f5e75c94d3643dd6481665f0ae430030c03d"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 31522816,
+          "end": 31588351,
+          "http": 206,
+          "contentRange": "bytes 31522816-31588351/149109429",
+          "bytes": 65536,
+          "sha256": "ca9d86089975473fb24fef5c1d9ca24823c1e0f87f90f652efbcffb48ec07ecd"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 30932992,
+          "end": 30998527,
+          "http": 206,
+          "contentRange": "bytes 30932992-30998527/149109429",
+          "bytes": 65536,
+          "sha256": "61dc8460a8cd775295de10421eb77a116e1a692e2ae2c9f5ef0590ae01d05106"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 30670848,
+          "end": 30736383,
+          "http": 206,
+          "contentRange": "bytes 30670848-30736383/149109429",
+          "bytes": 65536,
+          "sha256": "e777e3471a95915fe599f2bec1503d3023714c4cb082895ff5dc7fd3775e6356"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 30539776,
+          "end": 30605311,
+          "http": 206,
+          "contentRange": "bytes 30539776-30605311/149109429",
+          "bytes": 65536,
+          "sha256": "0403d8cbe56fe19fa3069ba022b4d30b52b579a11732edf26db7b9008f97d3dc"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 30474240,
+          "end": 30539775,
+          "http": 206,
+          "contentRange": "bytes 30474240-30539775/149109429",
+          "bytes": 65536,
+          "sha256": "97556b993e8a30413b7cc8a34f25f9488dadb41bd2e82e35a92ee3d809498f2c"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cluster.idx",
+          "start": 30408704,
+          "end": 30605311,
+          "http": 206,
+          "contentRange": "bytes 30408704-30605311/149109429",
+          "bytes": 196608,
+          "sha256": "69cda8562b42dcaa037d6a92d6418f9c3bc882296fe27f2792dfb5d6890e473a"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2018-51/indexes/cdx-00061.gz",
+          "start": 22650272,
+          "end": 22822204,
+          "http": 206,
+          "contentRange": "bytes 22650272-22822204/913359048",
+          "bytes": 171933,
+          "sha256": "9b622b3c20a8b1c60de85fbb779f4db3c63ca53b9ff4d9dc228c1966bdcccb2d"
+        }
+      ],
+      "blocks": [
+        {
+          "shard": "cdx-00061.gz",
+          "offset": 22650272,
+          "length": 171933,
+          "entries": 3000,
+          "targetEntries": 3
+        }
+      ],
+      "matches": [
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "KGGEVH3VX34HW7HQQSAUXNL4IPMOLQ4L",
+          "length": "98254",
+          "offset": "373201047",
+          "filename": "crawl-data/CC-MAIN-2018-51/segments/1544376823785.24/warc/CC-MAIN-20181212065445-20181212090945-00462.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20181212071410"
+        }
+      ],
+      "boundaryKeys": [
+        "com,eldiariodelcibao)/2018/04/moradores-del-distrito-municipal-de.html 20181210223933",
+        "com,eldiariodelfindelmundo)/busqueda?buscar=regularizaci%c3%b3n 20181210205442"
+      ],
+      "selectedBlocks": 1,
+      "status": "scanned"
+    },
+    {
+      "collection": "CC-MAIN-2019-04",
+      "size": 138763793,
+      "ranges": [
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 69402624,
+          "end": 69468159,
+          "http": 206,
+          "contentRange": "bytes 69402624-69468159/138763793",
+          "bytes": 65536,
+          "sha256": "a041f2ae7942a507de8c854b40ff4c9a1727d0440f34527a1862dd96a56f329b"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 34668544,
+          "end": 34734079,
+          "http": 206,
+          "contentRange": "bytes 34668544-34734079/138763793",
+          "bytes": 65536,
+          "sha256": "0975dbb10fe3be2f57fe97f84aecfcd2ebdd8d57049d1ae3f0b5187d8c36fbe0"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 17301504,
+          "end": 17367039,
+          "http": 206,
+          "contentRange": "bytes 17301504-17367039/138763793",
+          "bytes": 65536,
+          "sha256": "5e13624f892b1345ced3b84608ecaacec56c1919c27ec5ccf16016fb1c5856f0"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 26017792,
+          "end": 26083327,
+          "http": 206,
+          "contentRange": "bytes 26017792-26083327/138763793",
+          "bytes": 65536,
+          "sha256": "07edf1241645efe27741e31a2153de90892179c42c421dff94cc557f22bb25dd"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 30343168,
+          "end": 30408703,
+          "http": 206,
+          "contentRange": "bytes 30343168-30408703/138763793",
+          "bytes": 65536,
+          "sha256": "a1d2c9da9ad8bdb2ff462fe4471e0b8c14f683bc1418fd24d491408e4923d2d1"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 28180480,
+          "end": 28246015,
+          "http": 206,
+          "contentRange": "bytes 28180480-28246015/138763793",
+          "bytes": 65536,
+          "sha256": "a280e47021247a2fb11fd8a8c9495ed66f252d01635211886160bb4e45086cdd"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 29294592,
+          "end": 29360127,
+          "http": 206,
+          "contentRange": "bytes 29294592-29360127/138763793",
+          "bytes": 65536,
+          "sha256": "22cdeebff7656f9f8992ebfd0750fc6a11572477f4a5345232aea8fa5f9190ce"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 28770304,
+          "end": 28835839,
+          "http": 206,
+          "contentRange": "bytes 28770304-28835839/138763793",
+          "bytes": 65536,
+          "sha256": "4f881bd3bf619102344f5a4388eceb67e9f0de6d865b315e271ee03b47f3d554"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 28508160,
+          "end": 28573695,
+          "http": 206,
+          "contentRange": "bytes 28508160-28573695/138763793",
+          "bytes": 65536,
+          "sha256": "09915c3eb021d975e8348382b780bff9b33d1d625055ffc1682c8a78afa71211"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 28639232,
+          "end": 28704767,
+          "http": 206,
+          "contentRange": "bytes 28639232-28704767/138763793",
+          "bytes": 65536,
+          "sha256": "4a268a238d13a06e8b607277dd2582ebf8834e5e7f6aaae282c12c9936175fd2"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 28573696,
+          "end": 28639231,
+          "http": 206,
+          "contentRange": "bytes 28573696-28639231/138763793",
+          "bytes": 65536,
+          "sha256": "27db7abb1fe6d05f41fd9f488314653c8b1f8b9b743f0eff8d42024980d65d77"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cluster.idx",
+          "start": 28508160,
+          "end": 28704767,
+          "http": 206,
+          "contentRange": "bytes 28508160-28704767/138763793",
+          "bytes": 196608,
+          "sha256": "e818fa6309dcec75cccda412c24ae98d03aa8ec0a9f1676b921b9cefadef52f3"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-04/indexes/cdx-00061.gz",
+          "start": 255545194,
+          "end": 255778250,
+          "http": 206,
+          "contentRange": "bytes 255545194-255778250/711665857",
+          "bytes": 233057,
+          "sha256": "26d4303d45f98abdf19358e573bc8e8c2a1b966d5d4de070495c0e5b1829621e"
+        }
+      ],
+      "blocks": [
+        {
+          "shard": "cdx-00061.gz",
+          "offset": 255545194,
+          "length": 233057,
+          "entries": 3000,
+          "targetEntries": 416
+        }
+      ],
+      "matches": [
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "L2YDEC675JP7VWFMPN7KY6TL22ZLYA6N",
+          "length": "100029",
+          "offset": "291344123",
+          "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583662124.0/warc/CC-MAIN-20190119034320-20190119060320-00197.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20190119034606"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "E4WTFI7RXXFBZHH4ZGH3G6QP2DTHA74V",
+          "length": "99617",
+          "offset": "318013663",
+          "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583656577.40/warc/CC-MAIN-20190116011131-20190116033131-00371.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20190116014347"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "NQJC7JAB27FQ3MMUFZOHAHDOPNIQTFYI",
+          "length": "99482",
+          "offset": "302328728",
+          "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583656577.40/warc/CC-MAIN-20190116011131-20190116033131-00570.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20190116023935"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "ZRBB2GWY7YC5RCSHT7MAGBTW2LX4CBDS",
+          "length": "99270",
+          "offset": "294251550",
+          "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583656577.40/warc/CC-MAIN-20190116011131-20190116033131-00303.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20190116015207"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "346IPXDE2Z7ZY6FSYGA7HBN6COVBUOXO",
+          "length": "99680",
+          "offset": "289067198",
+          "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583681597.51/warc/CC-MAIN-20190119201117-20190119223117-00476.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20190119201401"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "LCNBIQJGFESQJ2IDNVBMKESHYV52N35J",
+          "length": "99498",
+          "offset": "286428688",
+          "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583681597.51/warc/CC-MAIN-20190119201117-20190119223117-00252.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20190119203835"
+        },
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "3VVXX4DIZ7KQZUXWJF5P7HLYDI76TG34",
+          "length": "99582",
+          "offset": "301831268",
+          "filename": "crawl-data/CC-MAIN-2019-04/segments/1547583681597.51/warc/CC-MAIN-20190119201117-20190119223117-00302.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20190119201342"
+        }
+      ],
+      "boundaryKeys": [
+        "com,eldiariodelcibao)/2018/03/padre-rogelio-en-proceso-de-destitucion.html 20190120173056",
+        "com,eldiariodelfindelmundo)/noticias/2011/03/21/34913-voto-electronico-vs-defraudacion-electoral 20190119143222"
+      ],
+      "selectedBlocks": 1,
+      "status": "scanned"
+    },
+    {
+      "collection": "CC-MAIN-2019-09",
+      "size": 139302757,
+      "ranges": [
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 69664768,
+          "end": 69730303,
+          "http": 206,
+          "contentRange": "bytes 69664768-69730303/139302757",
+          "bytes": 65536,
+          "sha256": "cda8ca1339a43c73df07119a02e0d0917d35150ac2c333f548fe5e7d096fb7b4"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 34799616,
+          "end": 34865151,
+          "http": 206,
+          "contentRange": "bytes 34799616-34865151/139302757",
+          "bytes": 65536,
+          "sha256": "ba7f971d0f38c50803902f011c1839909cf80fcf80d932583927df275824f033"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 17367040,
+          "end": 17432575,
+          "http": 206,
+          "contentRange": "bytes 17367040-17432575/139302757",
+          "bytes": 65536,
+          "sha256": "25ea75291a89d708259f2bd86a2ca138e4f0e9a0e1c814daa17c1d9a7b4a70e5"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 26083328,
+          "end": 26148863,
+          "http": 206,
+          "contentRange": "bytes 26083328-26148863/139302757",
+          "bytes": 65536,
+          "sha256": "e4678b3a73702a761824d3f3e43c1b58329fe6047a9f9d184d874e6ef7535a4e"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 30474240,
+          "end": 30539775,
+          "http": 206,
+          "contentRange": "bytes 30474240-30539775/139302757",
+          "bytes": 65536,
+          "sha256": "5acb903f0f1dbb7a298221bc308a3df631380f9581e77f48214a824a2d5654e4"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 28311552,
+          "end": 28377087,
+          "http": 206,
+          "contentRange": "bytes 28311552-28377087/139302757",
+          "bytes": 65536,
+          "sha256": "0b8c91b8ec08abf7d386a126dbd42466e5bb1b479063d191f1dbb3fac191f131"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 27197440,
+          "end": 27262975,
+          "http": 206,
+          "contentRange": "bytes 27197440-27262975/139302757",
+          "bytes": 65536,
+          "sha256": "ce21b6009a82f1c339fd1a328e82260cbfe93bebf347ee463e9c6834d4e1a8d0"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 27787264,
+          "end": 27852799,
+          "http": 206,
+          "contentRange": "bytes 27787264-27852799/139302757",
+          "bytes": 65536,
+          "sha256": "a1bc9c5a140599076346baba80d08767cc593c41a01d92f94bef877a8a7dbafc"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 28049408,
+          "end": 28114943,
+          "http": 206,
+          "contentRange": "bytes 28049408-28114943/139302757",
+          "bytes": 65536,
+          "sha256": "d02e843d565ecc65e94f016ebe4a76f1d228087d09c2cbe4f0331fd43633caee"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 28180480,
+          "end": 28246015,
+          "http": 206,
+          "contentRange": "bytes 28180480-28246015/139302757",
+          "bytes": 65536,
+          "sha256": "460c49428f15d812062640765b47d6e1de3f958425c90ebb55444819ab292e66"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 28246016,
+          "end": 28311551,
+          "http": 206,
+          "contentRange": "bytes 28246016-28311551/139302757",
+          "bytes": 65536,
+          "sha256": "147d262211788e8c17923808f6b17e70bf1497888cab8a4254cb018567f2b628"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cluster.idx",
+          "start": 28114944,
+          "end": 28311551,
+          "http": 206,
+          "contentRange": "bytes 28114944-28311551/139302757",
+          "bytes": 196608,
+          "sha256": "a66f645fe80613c9ce2d2f695c2f796ebba6a16ec067aff0b4a004ecd2930072"
+        },
+        {
+          "path": "cc-index/collections/CC-MAIN-2019-09/indexes/cdx-00061.gz",
+          "start": 17470612,
+          "end": 17699814,
+          "http": 206,
+          "contentRange": "bytes 17470612-17699814/895960928",
+          "bytes": 229203,
+          "sha256": "de07c4649d80e93ff293710ece62fc479d56cf8a3e8c8b478e666444eba31af8"
+        }
+      ],
+      "blocks": [
+        {
+          "shard": "cdx-00061.gz",
+          "offset": 17470612,
+          "length": 229203,
+          "entries": 3000,
+          "targetEntries": 166
+        }
+      ],
+      "matches": [
+        {
+          "url": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+          "mime": "text/html",
+          "mime-detected": "application/xhtml+xml",
+          "status": "200",
+          "digest": "V577SAIKPAHDB5BGLYA3L5CPSSAYRAXO",
+          "length": "100842",
+          "offset": "353451780",
+          "filename": "crawl-data/CC-MAIN-2019-09/segments/1550247505838.65/warc/CC-MAIN-20190221152543-20190221174543-00201.warc.gz",
+          "charset": "UTF-8",
+          "languages": "spa",
+          "captureTimestamp": "20190221163445"
+        }
+      ],
+      "boundaryKeys": [
+        "com,eldiariodelarepublica)/nota/2019-1-18-18-3-0-una-generacion-dorada 20190220122307",
+        "com,eldiariodelcibao)/2018/07/mujer-mata-su-mama-y-abuela-en-new.html 20190216171422"
+      ],
+      "selectedBlocks": 1,
+      "status": "scanned"
+    }
+  ],
+  "warcs": [
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "S7YRAYNYA35YGK3Z3K2NOH3YCTIACU7R",
+        "length": "95857",
+        "offset": "444565463",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676590794.69/warc/CC-MAIN-20180719090301-20180719110301-00197.warc.gz",
+        "captureTimestamp": "20180719094545"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-30/segments/1531676590794.69/warc/CC-MAIN-20180719090301-20180719110301-00197.warc.gz",
+          "start": 444565463,
+          "end": 444661319,
+          "http": 206,
+          "contentRange": "bytes 444565463-444661319/1033177302",
+          "bytes": 95857,
+          "sha256": "bb26f368f571cc2b9c2871aad387f049c1a812e43f2b792114f9e5988cccde55"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+      "title": "20 años de prisión a  productor de TV. Miguel Angel Medrano a  por alegada violación de una mujer",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "b7b07e22004e2c3c0183f75ab4ad3c703858f8738e97df2a1d2143187cec3f90",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "CZL4PZRQAOFHPP7JM2IYC2QDQLIDGEAZ",
+        "length": "94537",
+        "offset": "457398794",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589752.56/warc/CC-MAIN-20180717144908-20180717164908-00371.warc.gz",
+        "captureTimestamp": "20180717153527"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-30/segments/1531676589752.56/warc/CC-MAIN-20180717144908-20180717164908-00371.warc.gz",
+          "start": 457398794,
+          "end": 457493330,
+          "http": 206,
+          "contentRange": "bytes 457398794-457493330/1045476381",
+          "bytes": 94537,
+          "sha256": "ae0f2fe5e35814889b64a294694c81123a4842166f53ff35a044373e21c692df"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+      "title": "ANGEL DELGADO DE HAINA PARA LA NBA",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "32077654e6f4d20c1bec233ee3090e4937a5533d18b51894bdfe729dc03ee39e",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "JIHNQRWWHQ37FHPNJSIVCQOIGVSWV4JS",
+        "length": "95563",
+        "offset": "436391636",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589892.87/warc/CC-MAIN-20180717183929-20180717203929-00201.warc.gz",
+        "captureTimestamp": "20180717190430"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-30/segments/1531676589892.87/warc/CC-MAIN-20180717183929-20180717203929-00201.warc.gz",
+          "start": 436391636,
+          "end": 436487198,
+          "http": 206,
+          "contentRange": "bytes 436391636-436487198/1031540382",
+          "bytes": 95563,
+          "sha256": "a0efe01c14bca417e0f9099743261ed650548c57a3d5b5a3f3d7ef41c4536b9c"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+      "title": "El cambio no viene, hay que hacerlo",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "ac296e980e0141d4106be296defa9577083086db4cec64d2358e99e7b5103f61",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "ZYPIWSE26KBOEACBGZFBUVZCXQSVDI2Y",
+        "length": "94450",
+        "offset": "447686570",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589892.87/warc/CC-MAIN-20180717183929-20180717203929-00570.warc.gz",
+        "captureTimestamp": "20180717184231"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-30/segments/1531676589892.87/warc/CC-MAIN-20180717183929-20180717203929-00570.warc.gz",
+          "start": 447686570,
+          "end": 447781019,
+          "http": 206,
+          "contentRange": "bytes 447686570-447781019/1033286950",
+          "bytes": 94450,
+          "sha256": "7f32c005e904191e4e9d9371c131583d0de0d49e01a808f56f07437644c54f92"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+      "title": "Félix Bautista se burla de Estados Unidos; no tengo cuentas ni bienes alla...",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "216a4b38c957ec08c432f51ea421311e879c0dd79e53d47c71360a743e0b4a78",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "VQJHFUKR2SGFNZKM6DHUSJESTZZLTTKU",
+        "length": "111593",
+        "offset": "433781395",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00303.warc.gz",
+        "captureTimestamp": "20180723173030"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00303.warc.gz",
+          "start": 433781395,
+          "end": 433892987,
+          "http": 206,
+          "contentRange": "bytes 433781395-433892987/1014997595",
+          "bytes": 111593,
+          "sha256": "3fa0e28ab3a8887ad5e9ff6e3e03d1868e45fb3a254721a75b381487242d0529"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+      "title": "Los Yankees otorgan un minuto de silencio en honor al joven dominicano Lesandro Guzmán.",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "fe1f86bdefc25d7cc9a6078f754f5d701965ce578ab1ab0865dfe24dab7d39d8",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "KWVMKZ3KY3W3LQD5LP6H3HO4GYQWRSCK",
+        "length": "94520",
+        "offset": "441405636",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676589752.56/warc/CC-MAIN-20180717144908-20180717164908-00476.warc.gz",
+        "captureTimestamp": "20180717152944"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-30/segments/1531676589752.56/warc/CC-MAIN-20180717144908-20180717164908-00476.warc.gz",
+          "start": 441405636,
+          "end": 441500155,
+          "http": 206,
+          "contentRange": "bytes 441405636-441500155/1039486997",
+          "bytes": 94520,
+          "sha256": "7d28cd5b79c9241f81bc6117d11e3d218533a5630a3d8f11811b8b03a27e6d3b"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+      "title": "POLITO VEGA.... REY ABANDONADO",
+      "bodyWords": 48,
+      "bodySha256": "8a87a26bfdea4c24d61ab6f36354c13498cf8110319e264165601823c24398db",
+      "warcSha256": "950e98aa60ae592fdf2867eb1f3875148688a436aef680fea0d0d47ef87ec85b",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "ZOIGUPCQQHVWKQ4R4VVIL3RVWY5RMQ3O",
+        "length": "111935",
+        "offset": "455786027",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00462.warc.gz",
+        "captureTimestamp": "20180723171752"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00462.warc.gz",
+          "start": 455786027,
+          "end": 455897961,
+          "http": 206,
+          "contentRange": "bytes 455786027-455897961/1055930188",
+          "bytes": 111935,
+          "sha256": "47f876f559c23129466be971e8988054e38ec9b2978106122bf1c0cca6de348a"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+      "title": "Roban en la habitación de hotel de Maluma en Moscú y se llevan un botín de casi 800.000 dólares",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "ec7ab3a4feca85d23ae219dfa4c72b1ee926d7ac325dfa12561555648567ef77",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "Y6C4QXC3JPOJ7EA2VRZGGC7IIYMWFN7N",
+        "length": "94310",
+        "offset": "442990654",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676593142.83/warc/CC-MAIN-20180722080925-20180722100925-00252.warc.gz",
+        "captureTimestamp": "20180722085343"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-30/segments/1531676593142.83/warc/CC-MAIN-20180722080925-20180722100925-00252.warc.gz",
+          "start": 442990654,
+          "end": 443084963,
+          "http": 206,
+          "contentRange": "bytes 442990654-443084963/1050227537",
+          "bytes": 94310,
+          "sha256": "592431332e4278e18826de09333bbbfe28fbfaf495792b1eb4bfffc460c42aed"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+      "title": "Sacan por la fuerza haitianos ilegales de Cambita",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "f04d340488558048710b22b22fbfa260a47dfc09c0249374065184185b0707e5",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "LFRGBTH5QA4KEHTNPSREAWEN62356SD7",
+        "length": "111813",
+        "offset": "466777929",
+        "filename": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00302.warc.gz",
+        "captureTimestamp": "20180723171502"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-30/segments/1531676599291.24/warc/CC-MAIN-20180723164955-20180723184955-00302.warc.gz",
+          "start": 466777929,
+          "end": 466889741,
+          "http": 206,
+          "contentRange": "bytes 466777929-466889741/1070909147",
+          "bytes": 111813,
+          "sha256": "50bb0d55b3f74cc497bcff734553eb21040e4278fc74975950829870e5460897"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+      "title": "Sepultan restos del adolescente de 15 años, Lesandro Guzmán Feliz (Junior) en  El Bronx",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "3c7cf778ed0bcda9aa364ec1991c1512c71ab1deff0a9798cb8eae8037bd5758",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "ILOTOIXOT5WMD5XCAYK36DSYW2FZ7NWJ",
+        "length": "95558",
+        "offset": "317037759",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267162563.97/warc/CC-MAIN-20180925222545-20180926002945-00277.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20180925222825"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-39/segments/1537267162563.97/warc/CC-MAIN-20180925222545-20180926002945-00277.warc.gz",
+          "start": 317037759,
+          "end": 317133316,
+          "http": 206,
+          "contentRange": "bytes 317037759-317133316/953241727",
+          "bytes": 95558,
+          "sha256": "5b11532df745cc0488bf5286fce0e15179fc0bbad6d9792301557771057ed4f2"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+      "title": "20 años de prisión a  productor de TV. Miguel Angel Medrano a  por alegada violación de una mujer",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "851ff93831dc7abeadcd28a292aee46898e35821767f10ab83c89ea5269a2edd",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "ZIP5I6OFXP4FK32MEALQS43NDMCLM32V",
+        "length": "94555",
+        "offset": "317063686",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156471.4/warc/CC-MAIN-20180920120835-20180920141235-00291.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180920123930"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-39/segments/1537267156471.4/warc/CC-MAIN-20180920120835-20180920141235-00291.warc.gz",
+          "start": 317063686,
+          "end": 317158240,
+          "http": 206,
+          "contentRange": "bytes 317063686-317158240/933497495",
+          "bytes": 94555,
+          "sha256": "105c61f1b59feb6b7dfebe6433634525a75595fa902d2ddc343a1a7aa8304cf6"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+      "title": "ANGEL DELGADO DE HAINA PARA LA NBA",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "7cc3ff80b2bab8168743f38965ac0d4595e479790974c1b76d9fc05de8b57549",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "VCEU4R6E3RICQMC5CGZTKCIBU2CJOS5B",
+        "length": "94504",
+        "offset": "327662424",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156724.6/warc/CC-MAIN-20180921013907-20180921034307-00281.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180921024708"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-39/segments/1537267156724.6/warc/CC-MAIN-20180921013907-20180921034307-00281.warc.gz",
+          "start": 327662424,
+          "end": 327756927,
+          "http": 206,
+          "contentRange": "bytes 327662424-327756927/949174836",
+          "bytes": 94504,
+          "sha256": "a469b639f415df3bb64ac20da6b7bf1a838c4d7e75fcc39e7b16f0577b9fc4c8"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+      "title": "El cambio no viene, hay que hacerlo",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "cd263f8a139db56dd58ca929fe9bb682f09bf7e51d95bfdc085841b896a00346",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "635JKG4HWWKXS5YPRHT77DDOGR5NGS7N",
+        "length": "94465",
+        "offset": "315045304",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156471.4/warc/CC-MAIN-20180920120835-20180920141235-00250.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180920133203"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-39/segments/1537267156471.4/warc/CC-MAIN-20180920120835-20180920141235-00250.warc.gz",
+          "start": 315045304,
+          "end": 315139768,
+          "http": 206,
+          "contentRange": "bytes 315045304-315139768/945399322",
+          "bytes": 94465,
+          "sha256": "644483918c36e3e9e7612523a70c525c35a8c83d7e2d18555c55521af0fd1415"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+      "title": "Félix Bautista se burla de Estados Unidos; no tengo cuentas ni bienes alla...",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "b6270f0bf76779b0679076da73f54cb1ba9c652c1b4cecced0904f1314b22d55",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "H4KRKRK5UUOSCEZWPOVRQX2RNN6HXI34",
+        "length": "93907",
+        "offset": "318284577",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267155676.21/warc/CC-MAIN-20180918185612-20180918205612-00063.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180918193306"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-39/segments/1537267155676.21/warc/CC-MAIN-20180918185612-20180918205612-00063.warc.gz",
+          "start": 318284577,
+          "end": 318378483,
+          "http": 206,
+          "contentRange": "bytes 318284577-318378483/932218056",
+          "bytes": 93907,
+          "sha256": "49cccf451b3e01a41e04eae879a0c04bf99f90ff6d4a783c07082fd04161972a"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+      "title": "Los Yankees otorgan un minuto de silencio en honor al joven dominicano Lesandro Guzmán.",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "5ece3b64c4b529eb3102e7d13522b293e04809fdeea271d00b67d1c0108167bb",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "B5A3TZR6QLORU77464KMUTNQOPSDYIW2",
+        "length": "94675",
+        "offset": "317879703",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267156192.24/warc/CC-MAIN-20180919102700-20180919122700-00236.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180919103050"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-39/segments/1537267156192.24/warc/CC-MAIN-20180919102700-20180919122700-00236.warc.gz",
+          "start": 317879703,
+          "end": 317974377,
+          "http": 206,
+          "contentRange": "bytes 317879703-317974377/928457176",
+          "bytes": 94675,
+          "sha256": "8c8fb9b04a1a50003fca7a69ccd378d48444710600b604fd6fe3cfb003899166"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+      "title": "POLITO VEGA.... REY ABANDONADO",
+      "bodyWords": 48,
+      "bodySha256": "8a87a26bfdea4c24d61ab6f36354c13498cf8110319e264165601823c24398db",
+      "warcSha256": "ab95eb0154f8086f87218317436e4ff6b7f88bac8381801fc43a2467a9443d6d",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "UWCYQJ3UGQUS6ZKJVWXFMLE3WAVK2YVL",
+        "length": "102516",
+        "offset": "321718440",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267160842.79/warc/CC-MAIN-20180924224739-20180925005139-00542.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180924225851"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-39/segments/1537267160842.79/warc/CC-MAIN-20180924224739-20180925005139-00542.warc.gz",
+          "start": 321718440,
+          "end": 321820955,
+          "http": 206,
+          "contentRange": "bytes 321718440-321820955/964043257",
+          "bytes": 102516,
+          "sha256": "98ebf2a4e02d2d9f17d6c7beedd8b8e049bfcbc8f109b0017cae819ac03c2be5"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+      "title": "Roban en la habitación de hotel de Maluma en Moscú y se llevan un botín de casi 800.000 dólares",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "4d5df3b32ebe666ac58a9a4f366d4f7a366510b07ec562ca06f1f41f4eebcb5c",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "QSDUPFITTMYBIRPJ4FPWCXGYBH3JEPFX",
+        "length": "100773",
+        "offset": "321226419",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267159160.59/warc/CC-MAIN-20180923055928-20180923080328-00332.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180923062559"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-39/segments/1537267159160.59/warc/CC-MAIN-20180923055928-20180923080328-00332.warc.gz",
+          "start": 321226419,
+          "end": 321327191,
+          "http": 206,
+          "contentRange": "bytes 321226419-321327191/945605959",
+          "bytes": 100773,
+          "sha256": "7da9f2b9d098f30cc6905deeca5ad5e9119100c49936e0a336bab262b7a58e6e"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+      "title": "Sacan por la fuerza haitianos ilegales de Cambita",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "063e80d3b6047d7a3dd770fd7f28c7043906ea5fb8fc861af5233dee20113be0",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "M2JPR7BHHH6T2IXZYIAL6T7OQTFCSIOE",
+        "length": "94118",
+        "offset": "325057540",
+        "filename": "crawl-data/CC-MAIN-2018-39/segments/1537267155676.21/warc/CC-MAIN-20180918185612-20180918205612-00062.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa,eng",
+        "captureTimestamp": "20180918185908"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-39/segments/1537267155676.21/warc/CC-MAIN-20180918185612-20180918205612-00062.warc.gz",
+          "start": 325057540,
+          "end": 325151657,
+          "http": 206,
+          "contentRange": "bytes 325057540-325151657/956173719",
+          "bytes": 94118,
+          "sha256": "074b00e090cbf66d2606a4e8ea173b94601c84e4864c01fcfa06cfcf7c17599b"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+      "title": "Sepultan restos del adolescente de 15 años, Lesandro Guzmán Feliz (Junior) en  El Bronx",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "0bd5d7f59488d813b21a0c2b2ac4baa6511890360a98e66bd24facff521d7202",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "T3OU56SR3XYLW4ZOXSUBEX4IBZ7Q4HII",
+        "length": "105450",
+        "offset": "388323135",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039746171.27/warc/CC-MAIN-20181119233342-20181120015342-00277.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181119233534"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-47/segments/1542039746171.27/warc/CC-MAIN-20181119233342-20181120015342-00277.warc.gz",
+          "start": 388323135,
+          "end": 388428584,
+          "http": 206,
+          "contentRange": "bytes 388323135-388428584/1039038107",
+          "bytes": 105450,
+          "sha256": "2f0756d11a6c65bbbb35eb525ff74892feeff03395bd708f123bbfc00687738e"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/20-anos-de-prision-productor-de-tv.html",
+      "title": "20 años de prisión a  productor de TV. Miguel Angel Medrano a  por alegada violación de una mujer",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "397db2a72f4ef1e971fbda49dd2c34bf246f5a152a032a900a9cebdf70460e26",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "WEYIX6KPEI7PHWI2JMJQ67IFE4Y3K66G",
+        "length": "99190",
+        "offset": "434230954",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039741578.24/warc/CC-MAIN-20181114020650-20181114042650-00291.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181114023436"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-47/segments/1542039741578.24/warc/CC-MAIN-20181114020650-20181114042650-00291.warc.gz",
+          "start": 434230954,
+          "end": 434330143,
+          "http": 206,
+          "contentRange": "bytes 434230954-434330143/1090924653",
+          "bytes": 99190,
+          "sha256": "1a17144786cf90eaf21128a1ae14be0b82c81302a646f2269056801615e8f196"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/angel-delgado-de-haina-para-la-nba.html",
+      "title": "ANGEL DELGADO DE HAINA PARA LA NBA",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "e6e6126b9d6f371aa2a2e3fde3c13d80cc606b2f24e58684670e18b53fa9c659",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "E4LBFENO2G6I3YTKSVV2L44FY77LLSXV",
+        "length": "99317",
+        "offset": "392155160",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039746205.96/warc/CC-MAIN-20181122101520-20181122123520-00281.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181122112124"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-47/segments/1542039746205.96/warc/CC-MAIN-20181122101520-20181122123520-00281.warc.gz",
+          "start": 392155160,
+          "end": 392254476,
+          "http": 206,
+          "contentRange": "bytes 392155160-392254476/1041022421",
+          "bytes": 99317,
+          "sha256": "13e9efb7ffce1577a1ba8bcae00b9ae034d4e4f59d87fe3bfb54ba9e95f155ed"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+      "title": "El cambio no viene, hay que hacerlo",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "a5adb47c3a454aaba3597ae2d8dc996e40be1c3532167651993ecbb4c9a87831",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "XXXUTXNAS46R7QQA2HEGQYSN7QJQEPUJ",
+        "length": "99079",
+        "offset": "407063226",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039741578.24/warc/CC-MAIN-20181114020650-20181114042650-00250.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181114031952"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-47/segments/1542039741578.24/warc/CC-MAIN-20181114020650-20181114042650-00250.warc.gz",
+          "start": 407063226,
+          "end": 407162304,
+          "http": 206,
+          "contentRange": "bytes 407063226-407162304/1068931716",
+          "bytes": 99079,
+          "sha256": "0aa5b1e960a6a1c7f57bcc3bd7b60d762c40204c87ca500cbe4decdb8c8c78e9"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/felix-bautista-se-burla-de-estados.html",
+      "title": "Félix Bautista se burla de Estados Unidos; no tengo cuentas ni bienes alla...",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "9bffe38d7935b1f61a644748ec85dba470624e0b3244e68074dd0ff7fec49574",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "ICWJS6CTMADIJU2FZULWC5CVSKCTTB3I",
+        "length": "98911",
+        "offset": "420680304",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00063.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181115082559"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00063.warc.gz",
+          "start": 420680304,
+          "end": 420779214,
+          "http": 206,
+          "contentRange": "bytes 420680304-420779214/1067718108",
+          "bytes": 98911,
+          "sha256": "8b4832c32ab970cbb335eefce9f4a033fc41fbeee0b71e1f3088b4cef12693ad"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/los-yankees-otorgan-un-minuto-de.html",
+      "title": "Los Yankees otorgan un minuto de silencio en honor al joven dominicano Lesandro Guzmán.",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "0426d04a7f0aa1906eef05279b6687f7da4bd1a7fc2d893ac263f630047080c9",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "57O76B7PWESYXFSCAIXEFHXVLGJON54F",
+        "length": "99202",
+        "offset": "426337132",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00236.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181115075420"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00236.warc.gz",
+          "start": 426337132,
+          "end": 426436333,
+          "http": 206,
+          "contentRange": "bytes 426337132-426436333/1083297063",
+          "bytes": 99202,
+          "sha256": "f7cdb3afb69ec8ed026042366281f349ef6c0c9f1bbd82634de1013b5a693f10"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/polito-vega-rey-abandonado.html",
+      "title": "POLITO VEGA.... REY ABANDONADO",
+      "bodyWords": 48,
+      "bodySha256": "8a87a26bfdea4c24d61ab6f36354c13498cf8110319e264165601823c24398db",
+      "warcSha256": "110aeb5158e01d8ea950c6db0e3d21353956b951a54460b732e8d302b344305d",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "7VUFD6OAIAYGOQXVMXLIW3TFL2XOMHO4",
+        "length": "99004",
+        "offset": "417187774",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742963.17/warc/CC-MAIN-20181115223739-20181116005739-00332.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181115230155"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-47/segments/1542039742963.17/warc/CC-MAIN-20181115223739-20181116005739-00332.warc.gz",
+          "start": 417187774,
+          "end": 417286777,
+          "http": 206,
+          "contentRange": "bytes 417187774-417286777/1078216488",
+          "bytes": 99004,
+          "sha256": "528b24e0c2f181d678f4b8689e0b7488eb0d0a044b01b7f6d960f24eb35084a6"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+      "title": "Sacan por la fuerza haitianos ilegales de Cambita",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "f908f52f6ded9b753a856370356f1024ac9707ac6805066dc8fdc0fbef8187d2",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "IIGU2FSF3KSVODE3MJMUI4LLTUQQ3TJL",
+        "length": "99108",
+        "offset": "412874037",
+        "filename": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00062.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181115075409"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-47/segments/1542039742569.45/warc/CC-MAIN-20181115075207-20181115101207-00062.warc.gz",
+          "start": 412874037,
+          "end": 412973144,
+          "http": 206,
+          "contentRange": "bytes 412874037-412973144/1069042070",
+          "bytes": 99108,
+          "sha256": "f501b58c6a90e11a6ad95b53f40ef293671c4e78c9b86b17b75d46a4ba6a996b"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/sepultan-restos-del-adolescente-de-15.html",
+      "title": "Sepultan restos del adolescente de 15 años, Lesandro Guzmán Feliz (Junior) en  El Bronx",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "1d3847b59a5e1fb15c1dc5bb99591a8c85920471a8cc3d4570ed21fa54f0e481",
+      "status": "capture-retrieved-needs-editorial-validation"
+    },
+    {
+      "index": {
+        "url": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+        "mime": "text/html",
+        "mime-detected": "application/xhtml+xml",
+        "status": "200",
+        "digest": "KGGEVH3VX34HW7HQQSAUXNL4IPMOLQ4L",
+        "length": "98254",
+        "offset": "373201047",
+        "filename": "crawl-data/CC-MAIN-2018-51/segments/1544376823785.24/warc/CC-MAIN-20181212065445-20181212090945-00462.warc.gz",
+        "charset": "UTF-8",
+        "languages": "spa",
+        "captureTimestamp": "20181212071410"
+      },
+      "ranges": [
+        {
+          "path": "crawl-data/CC-MAIN-2018-51/segments/1544376823785.24/warc/CC-MAIN-20181212065445-20181212090945-00462.warc.gz",
+          "start": 373201047,
+          "end": 373299300,
+          "http": 206,
+          "contentRange": "bytes 373201047-373299300/1117879431",
+          "bytes": 98254,
+          "sha256": "b4e03c17303631711315d6106ad57ab5af319b2dd81e691c95aa137c41961334"
+        }
+      ],
+      "target": "http://www.eldiariodelcibao.com/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+      "title": "Roban en la habitación de hotel de Maluma en Moscú y se llevan un botín de casi 800.000 dólares",
+      "bodyWords": 0,
+      "bodySha256": null,
+      "warcSha256": "b1a74c6b830c9cccffb66dfbf221aca779b46ff284cbc0c9d2838fa4fd4bf892",
+      "status": "capture-retrieved-needs-editorial-validation"
+    }
+  ],
+  "scope": [
+    "/2018/06/20-anos-de-prision-productor-de-tv.html",
+    "/2018/06/angel-delgado-de-haina-para-la-nba.html",
+    "/2018/06/el-cambio-no-viene-hay-que-hacerlo.html",
+    "/2018/06/felix-bautista-se-burla-de-estados.html",
+    "/2018/06/los-yankees-otorgan-un-minuto-de.html",
+    "/2018/06/polito-vega-rey-abandonado.html",
+    "/2018/06/roban-en-la-habitacion-de-hotel-de.html",
+    "/2018/06/sacan-por-la-fuerza-haitianos-ilegales.html",
+    "/2018/06/sepultan-restos-del-adolescente-de-15.html"
+  ],
+  "runId": "83a9af2c-8dbd-4a33-b0ff-bee24f6d1e88",
+  "notebookId": "9adbcfcbfff1426badbcbce3bafbac94",
+  "interpretation": "Original URL records and WARC payloads retrieved by verified HTTP 206 ranges. Article extraction and publication dates still require validation; no automatic evidence promotion."
+}
